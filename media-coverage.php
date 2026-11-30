@@ -2,6 +2,14 @@
 // Mock Press Data
 $press_releases = [
     [
+        'title' => 'Air Purifiers, N95 Masks, Steam: What Actually Protects Your Lungs, And What\'s a Myth',
+        'date' => '2026-11-28',
+        'excerpt' => 'ETV Bharat features Dr. Ajay Garg, Respiratory Medicine Specialist at Prayag Hospitals, explaining what really protects the lungs from air pollution, from HEPA air purifiers and well-fitted N95 masks to the limits of steam and home remedies.',
+        'image' => 'https://imgs.etvbharat.com/etvbharat/prod-images/28-11-2026/1200-675-28214772-thumbnail-16x9-mask.jpg',
+        'source' => 'ETV Bharat',
+        'link' => 'https://www.etvbharat.com/en/health/n95-air-purifiers-protect-your-lungs-from-pollution-enn26112801647'
+    ],
+    [
         'title' => 'Is Your Sunscreen Still Effective If You Apply It Only Once A Day? Dermatologist Explains',
         'date' => '2026-11-15',
         'excerpt' => 'OnlyMyHealth speaks with a dermatologist at Prayag Hospitals Noida on whether a single morning application of sunscreen is enough, how long protection lasts, and when to reapply.',
