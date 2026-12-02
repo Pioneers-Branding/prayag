@@ -10,12 +10,36 @@ $press_releases = [
         'link' => 'https://www.etvbharat.com/en/health/n95-air-purifiers-protect-your-lungs-from-pollution-enn26112801647'
     ],
     [
+        'title' => 'Why Do You Feel More Bloated Before Your Period In Winter? A Gynaecologist Explains',
+        'date' => '2026-11-21',
+        'excerpt' => 'OnlyMyHealth speaks with a gynaecologist at Prayag Hospitals Noida on why premenstrual bloating can feel worse in winter, the hormonal and lifestyle factors behind it, and simple ways to ease the discomfort.',
+        'image' => 'assets/images/press/ANI-20261023071553.jpg',
+        'source' => 'OnlyMyHealth',
+        'link' => 'https://www.onlymyhealth.com/why-do-you-feel-more-bloated-before-your-period-in-winter-12977852003'
+    ],
+    [
         'title' => 'Is Your Sunscreen Still Effective If You Apply It Only Once A Day? Dermatologist Explains',
         'date' => '2026-11-15',
         'excerpt' => 'OnlyMyHealth speaks with a dermatologist at Prayag Hospitals Noida on whether a single morning application of sunscreen is enough, how long protection lasts, and when to reapply.',
-        'image' => 'TODO-ADD-ONLYMYHEALTH-IMAGE-URL',
+        'image' => 'assets/images/press/ANI-20261023071553.jpg',
         'source' => 'OnlyMyHealth',
         'link' => 'https://www.onlymyhealth.com/is-your-sunscreen-still-effective-if-you-apply-it-only-once-a-day-12977851868'
+    ],
+    [
+        'title' => 'Can You Reverse Type 2 Diabetes By Losing Weight? Doctors Explain How Metabolic Health Influences Remission',
+        'date' => '2026-11-14',
+        'excerpt' => 'OnlyMyHealth features expert insights from Prayag Hospitals on whether weight loss can put type 2 diabetes into remission and how metabolic health shapes the outcome.',
+        'image' => 'assets/images/press/ANI-20261023071553.jpg',
+        'source' => 'OnlyMyHealth',
+        'link' => 'https://www.onlymyhealth.com/can-type-2-diabetes-be-reversed-by-losing-weight-doctors-explain-12977851857'
+    ],
+    [
+        'title' => 'Leftover Sweets And Snacks: How Poor Storage Can Turn Food Unsafe',
+        'date' => '2026-11-09',
+        'excerpt' => 'NDTV features expert insights from Prayag Hospitals on how improperly stored festive sweets and snacks can become unsafe to eat, the risks involved, and how to store leftovers safely.',
+        'image' => 'assets/images/press/ANI-20261023071553.jpg',
+        'source' => 'NDTV',
+        'link' => 'https://www.ndtv.com/health/healthy-diet/leftover-sweets-and-snacks-how-poor-storage-can-turn-food-unsafe-12302046'
     ],
     [
         'title' => 'Reheating Leftover Festive Food: Common Mistakes That Can Make You Sick',
@@ -32,6 +56,30 @@ $press_releases = [
         'image' => 'https://c.ndtvimg.com/2026-11/8tr5i6g_festive-food-pexels-2_625x300_06_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900',
         'source' => 'NDTV',
         'link' => 'https://www.ndtv.com/health/healthy-diet/food-poisoning-after-a-festive-meal-which-symptoms-should-never-be-ignored-12293360'
+    ],
+    [
+        'title' => 'Slept With Makeup On Once? Here&rsquo;s What Happens To Your Skin Overnight',
+        'date' => '2026-11-07',
+        'excerpt' => 'OnlyMyHealth speaks with a dermatologist at Prayag Hospitals Noida on what happens to the skin when makeup is left on overnight, from clogged pores to irritation, and how to repair the damage.',
+        'image' => 'assets/images/press/ANI-20261023071553.jpg',
+        'source' => 'OnlyMyHealth',
+        'link' => 'https://www.onlymyhealth.com/what-happens-to-your-skin-if-you-sleep-with-makeup-on-12977851706'
+    ],
+    [
+        'title' => 'Can Using Too Much Lip Balm Make Your Lips Drier? Dermatologist Explains What You Should Know',
+        'date' => '2026-11-06',
+        'excerpt' => 'OnlyMyHealth speaks with a dermatologist at Prayag Hospitals Noida on whether frequent lip balm use can make lips drier, which ingredients to watch for, and how to keep lips healthy in winter.',
+        'image' => 'assets/images/press/ANI-20261023071553.jpg',
+        'source' => 'OnlyMyHealth',
+        'link' => 'https://www.onlymyhealth.com/can-using-too-much-lip-balm-make-your-lips-drier-dermatologist-explains-12977851695'
+    ],
+    [
+        'title' => 'Too Much Fried Food, Too Little Fibre. What Happens To Your Gut During Festivities?',
+        'date' => '2026-11-05',
+        'excerpt' => 'NDTV features expert insights from Prayag Hospitals on how a festive diet heavy in fried food and low in fibre affects gut health, and how to recover digestive balance after the celebrations.',
+        'image' => 'assets/images/press/ANI-20261023071553.jpg',
+        'source' => 'NDTV',
+        'link' => 'https://www.ndtv.com/health/healthy-diet/too-much-fried-food-too-little-fibre-what-happens-to-your-gut-during-festivities-12282527'
     ],
     [
         'title' => 'Emergency Laparoscopic Surgery Successfully Manages Large Ovarian Teratoma in 23-Year-Old Patient at Prayag Hospital',
