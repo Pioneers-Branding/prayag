@@ -13,7 +13,7 @@ $press_releases = [
         'title' => 'Why Do You Feel More Bloated Before Your Period In Winter? A Gynaecologist Explains',
         'date' => '2026-11-21',
         'excerpt' => 'OnlyMyHealth speaks with a gynaecologist at Prayag Hospitals Noida on why premenstrual bloating can feel worse in winter, the hormonal and lifestyle factors behind it, and simple ways to ease the discomfort.',
-        'image' => 'assets/images/press/ANI-20261023071553.jpg',
+        'image' => 'https://images.onlymyhealth.com/only-my-health-english/images/2026/11/21/template/image/Main-premenstrual-bloating-1795250867405.webp',
         'source' => 'OnlyMyHealth',
         'link' => 'https://www.onlymyhealth.com/why-do-you-feel-more-bloated-before-your-period-in-winter-12977852003'
     ],
@@ -21,7 +21,7 @@ $press_releases = [
         'title' => 'Is Your Sunscreen Still Effective If You Apply It Only Once A Day? Dermatologist Explains',
         'date' => '2026-11-15',
         'excerpt' => 'OnlyMyHealth speaks with a dermatologist at Prayag Hospitals Noida on whether a single morning application of sunscreen is enough, how long protection lasts, and when to reapply.',
-        'image' => 'assets/images/press/ANI-20261023071553.jpg',
+        'image' => 'https://images.onlymyhealth.com/only-my-health-english/images/2026/11/15/template/image/Main-sunscreen-once-daily-1794740172022.webp',
         'source' => 'OnlyMyHealth',
         'link' => 'https://www.onlymyhealth.com/is-your-sunscreen-still-effective-if-you-apply-it-only-once-a-day-12977851868'
     ],
@@ -29,7 +29,7 @@ $press_releases = [
         'title' => 'Can You Reverse Type 2 Diabetes By Losing Weight? Doctors Explain How Metabolic Health Influences Remission',
         'date' => '2026-11-14',
         'excerpt' => 'OnlyMyHealth features expert insights from Prayag Hospitals on whether weight loss can put type 2 diabetes into remission and how metabolic health shapes the outcome.',
-        'image' => 'assets/images/press/ANI-20261023071553.jpg',
+        'image' => 'https://images.onlymyhealth.com/only-my-health-english/images/2026/11/14/template/image/main-weight-loss-diabetes-1794650733974.webp',
         'source' => 'OnlyMyHealth',
         'link' => 'https://www.onlymyhealth.com/can-type-2-diabetes-be-reversed-by-losing-weight-doctors-explain-12977851857'
     ],
@@ -61,7 +61,7 @@ $press_releases = [
         'title' => 'Slept With Makeup On Once? Here&rsquo;s What Happens To Your Skin Overnight',
         'date' => '2026-11-07',
         'excerpt' => 'OnlyMyHealth speaks with a dermatologist at Prayag Hospitals Noida on what happens to the skin when makeup is left on overnight, from clogged pores to irritation, and how to repair the damage.',
-        'image' => 'assets/images/press/ANI-20261023071553.jpg',
+        'image' => 'https://images.onlymyhealth.com/only-my-health-english/images/2026/11/07/template/image/mn-Sleeping-With-Makeup-1794062710375.webp',
         'source' => 'OnlyMyHealth',
         'link' => 'https://www.onlymyhealth.com/what-happens-to-your-skin-if-you-sleep-with-makeup-on-12977851706'
     ],
@@ -69,7 +69,7 @@ $press_releases = [
         'title' => 'Can Using Too Much Lip Balm Make Your Lips Drier? Dermatologist Explains What You Should Know',
         'date' => '2026-11-06',
         'excerpt' => 'OnlyMyHealth speaks with a dermatologist at Prayag Hospitals Noida on whether frequent lip balm use can make lips drier, which ingredients to watch for, and how to keep lips healthy in winter.',
-        'image' => 'assets/images/press/ANI-20261023071553.jpg',
+        'image' => 'https://images.onlymyhealth.com/only-my-health-english/images/2026/11/06/template/image/mn-Lip-Balm-1793985743318.webp',
         'source' => 'OnlyMyHealth',
         'link' => 'https://www.onlymyhealth.com/can-using-too-much-lip-balm-make-your-lips-drier-dermatologist-explains-12977851695'
     ],
