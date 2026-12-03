@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Physiotherapy in Noida | Back Pain Physiotherapy | Prayag</title>
+    <title>Physiotherapy Hospital in Noida | Back Pain Physiotherapy | Prayag</title>
     <meta name="description" content="Expert physiotherapy & rehabilitation in Noida for pain, injury & post-surgery recovery at Prayag Hospital. Book a physio session today.">
     <meta name="keywords" content="physiotherapy in noida, physiotherapist noida, rehabilitation centre noida, back pain physio noida">
 
@@ -51,7 +51,7 @@
                     <!-- Left Column: Text Content -->
                     <div class="col-lg-7 col-md-12">
                         <h1 class="hero-main-title">
-                            Physiotherapy & Rehabilitation in Noida
+                            Physiotherapy Hospital in Noida for Pain and Rehabilitation
                         </h1>
                         <p class="hero-subtitle" style="color:#000 !important">
                             Prayag Hospital’s physiotherapy centre helps you regain strength, mobility, and function. We offer expert rehabilitation services for post-surgical recovery, sports injuries, and chronic pain management.
@@ -79,7 +79,7 @@
                         <div class="hero-image-wrapper">
                             <div class="hero-image-container">
                                 <img src="assets/images/physiotherpy-thumb-new.webp"
-                                    alt="Physiotherapy at Prayag Hospital" class="hero-image">
+                                    alt="Physiotherapy hospital in Noida &ndash; Prayag Hospital" class="hero-image">
                             </div>
                         </div>
                     </div>
@@ -181,13 +181,13 @@
                     We have a fully equipped rehabilitation gym with the latest exercise stations and electrotherapy modalities. Our team of highly qualified physiotherapists creates personalized treatment plans for each patient, monitoring progress at every step.
                 </p>
                 <p class="overview-text">
-                    Whether you are recovering from a major surgery like a joint replacement, suffering from chronic back pain, or rehabilitating after a stroke, our compassionate experts are here to guide you on your road to recovery.
+                    Whether you are recovering from a major surgery like a joint replacement, suffering from back pain physiotherapy for chronic pain, or rehabilitating after a stroke, our compassionate experts are here to guide you on your road to recovery.
                 </p>
             </div>
 
             <div class="overview-image-wrapper">
                 <img src="assets/images/physiotherpay-main.webp"
-                    alt="Rehabilitation Gym" class="overview-image">
+                    alt="Back pain physiotherapy at Prayag rehabilitation gym" class="overview-image">
             </div>
 
             <div class="overview-highlights">
@@ -583,7 +583,7 @@ endforeach; ?>
                             <div id="faqCollapse4" class="accordion-collapse collapse" aria-labelledby="faqHeading4"
                                 data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    Yes, physiotherapy is highly effective for lower back pain. Treatment may include manual therapy, core strengthening exercises, posture correction, and modalities like heat or electrical stimulation to reduce pain.
+                                    Yes. Physical therapy treatment for lower back pain is one of the most effective non-surgical options. Our back pain physiotherapy combines manual therapy, electrotherapy and guided exercises to reduce pain, improve posture and prevent it from coming back.
                                 </div>
                             </div>
                         </div>
@@ -616,6 +616,21 @@ endforeach; ?>
                                 data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
                                     Absolutely. We specialize in sports injury rehabilitation for athletes of all levels. We treat conditions like sprains, strains, ligament tears, and tendinitis, helping you return to your sport safely.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ 7 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqHeading7">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faqCollapse7" aria-expanded="false" aria-controls="faqCollapse7">
+                                    How long does back pain physiotherapy take?
+                                </button>
+                            </h2>
+                            <div id="faqCollapse7" class="accordion-collapse collapse" aria-labelledby="faqHeading7"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Most patients notice improvement within a few sessions. The full course depends on the cause and severity of the pain, and your physiotherapist will plan it after your first assessment.
                                 </div>
                             </div>
                         </div>

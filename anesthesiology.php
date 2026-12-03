@@ -51,10 +51,13 @@
                     <!-- Left Column: Text Content -->
                     <div class="col-lg-7 col-md-12">
                         <h1 class="hero-main-title">
-                            Anaesthesiology & Pain Management
+                            Anesthesiology and Critical Care in Noida
                         </h1>
                         <p class="hero-subtitle" style="color:#000 !important">
                             Ensuring patient safety and comfort is our top priority. We provide world-class anesthesia services for all surgical specialties, critical care, and pain management using advanced monitoring and precision techniques.
+                        </p>
+                        <p class="hero-subtitle" style="color:#000 !important">
+                            Our Department of Anesthesiology and Critical Care supports every surgical and intensive-care team at Prayag Hospital. Each procedure is planned and supervised by a qualified medical anesthesiologist, from the pre-anesthetic checkup to recovery. We offer complete general anesthesia services alongside regional, spinal and day-care anesthesia, so every patient gets the safest option for their surgery and health condition.
                         </p>
 
                         <!-- CTA Buttons -->
@@ -79,7 +82,7 @@
                         <div class="hero-image-wrapper">
                             <div class="hero-image-container">
                                 <img src="assets/images/Anesthesiology-thumb.webp"
-                                    alt="Anesthesiology at Prayag Hospital" class="hero-image">
+                                    alt="General anesthesia services at Prayag Hospital Noida operation theatre" class="hero-image">
                             </div>
                         </div>
                     </div>
@@ -183,11 +186,14 @@
                 <p class="overview-text">
                     In addition to surgical support, our department plays a crucial role in the management of critically ill patients in the ICU and providing painless delivery (labor analgesia) services. We also run a specialized Pain Management Clinic to help patients suffering from chronic pain.
                 </p>
+                <p class="overview-text">
+                    Before, during and after surgery, a medical anesthesiologist monitors your breathing, heart rate, blood pressure and oxygen levels to keep you safe and comfortable.
+                </p>
             </div>
 
             <div class="overview-image-wrapper">
                 <img src="assets/images/Anesthesiology-main.webp"
-                    alt="Anesthesia Workstation" class="overview-image">
+                    alt="Anesthesiology and critical care unit at Prayag Hospital" class="overview-image">
             </div>
 
             <div class="overview-highlights">
@@ -304,7 +310,7 @@
                         </div>
                         <h3 class="treatment-card-title">General Anesthesia</h3>
                         <p class="treatment-card-description">
-                            Complete unconsciousness and loss of sensation during major surgeries, ensuring the patient feels no pain.
+                            General anesthesia services for major surgeries, with a medical anesthesiologist monitoring you from start to finish.
                         </p>
                     </div>
                 </div>
@@ -456,9 +462,9 @@
     <section class="doctors-section" id="doctors">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Our Anesthesiologists</h2>
+                <h2 class="section-title">Meet Our Medical Anesthesiologists</h2>
                 <p class="section-subtitle">
-                    Meet the experts who ensure your safety and comfort.
+                    Our team of experienced medical anesthesiologists is available round the clock for planned surgeries, emergencies and ICU care.
                 </p>
             </div>
 
@@ -615,6 +621,36 @@
                                 data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
                                     General anesthesia makes you completely unconscious. Regional anesthesia (like spinal or epidural) numbs a specific part of the body while you remain awake or lightly sedated.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ 7 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqHeading7">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faqCollapse7" aria-expanded="false" aria-controls="faqCollapse7">
+                                    What does a medical anesthesiologist do?
+                                </button>
+                            </h2>
+                            <div id="faqCollapse7" class="accordion-collapse collapse" aria-labelledby="faqHeading7"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    A medical anesthesiologist is a doctor who specialises in anesthesia, pain relief and critical care. They assess you before surgery, give and monitor anesthesia during the procedure, and manage your pain and recovery afterwards.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ 8 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqHeading8">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faqCollapse8" aria-expanded="false" aria-controls="faqCollapse8">
+                                    Which surgeries need general anesthesia services?
+                                </button>
+                            </h2>
+                            <div id="faqCollapse8" class="accordion-collapse collapse" aria-labelledby="faqHeading8"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    General anesthesia is usually used for major or long procedures such as cardiac, brain, abdominal and many orthopaedic surgeries. For some procedures, your anesthesiologist may recommend regional or spinal anesthesia instead after your pre-anesthetic checkup.
                                 </div>
                             </div>
                         </div>

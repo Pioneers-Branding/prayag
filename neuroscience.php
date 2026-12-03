@@ -5,7 +5,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Brain & Spine Care Noida | Neuro Surgery | Prayag Hospital</title>
+    <title>Neurology Hospital Noida | Brain Specialist Hospital | Prayag</title>
     <meta name="description" content="Brain and spine care in Noida & Greater Noida. Consult a neurologist in Greater Noida or our neuro surgeons for stroke, epilepsy, brain tumor & spine care.">
     <meta name="keywords" content="neurology hospital in noida, neurologist in noida, neurosurgeon noida, brain hospital noida">
 
@@ -52,12 +52,15 @@
                     <!-- Left Column: Text Content -->
                     <div class="col-lg-7 col-md-12">
                         <h1 class="hero-main-title">
-                            Neurosciences - Advanced Brain & Spine Care in Noida
+                            Neurology Hospital Noida &ndash; Advanced Brain & Spine Care
                         </h1>
                         <p class="hero-subtitle" style="color:#000 !important">
                             Prayag Hospital offers world-class care for disorders of the brain, spine, and nervous system. 
                             Our team of expert neurologists and neurosurgeons uses advanced technology to provide comprehensive 
                             treatment for complex neurological conditions.
+                        </p>
+                        <p class="hero-subtitle" style="color:#000 !important">
+                            As a leading brain specialist hospital in Noida, Prayag offers round-the-clock stroke care, advanced neurosurgery and complete neuro-rehabilitation under one roof.
                         </p>
 
                         <!-- CTA Buttons -->
@@ -83,7 +86,7 @@
                         <div class="hero-image-wrapper">
                             <div class="hero-image-container">
                                 <img src="assets/images/Neuroscience-thumb.webp"
-                                    alt="Neuroscience at Prayag Hospital" class="hero-image">
+                                    alt="Brain specialist hospital in Noida &ndash; Prayag Neuroscience" class="hero-image">
                             </div>
                         </div>
                     </div>
@@ -183,7 +186,7 @@
                     The Centre for Neuroscience at Prayag Hospital is a Centre of Excellence dedicated to providing 
                     comprehensive care for diseases of the brain, spinal cord, peripheral nerves, and muscles. 
                     Integrating Neurology, Neurosurgery, and Neuro-Critical Care, we offer a multidisciplinary 
-                    approach to complex neurological disorders.
+                    approach to complex neurological disorders. This integrated approach has made Prayag a trusted neurology hospital in Noida for patients across Delhi NCR.
                 </p>
                 <p class="overview-text">
                     Our facility is equipped with cutting-edge technology including Neuro-Navigation systems, 
@@ -198,7 +201,7 @@
             </div>
 
             <div class="overview-image-wrapper">
-                <img src="assets/images/Neuroscience-main.webp" alt="Prayag Hospital Neuroscience Center"
+                <img src="assets/images/Neuroscience-main.webp" alt="Neurology hospital Noida &ndash; Prayag Neuroscience Centre"
                     class="overview-image">
             </div>
 
@@ -339,7 +342,7 @@
                         </div>
                         <h3 class="treatment-card-title">Clinical Neurology Services</h3>
                         <p class="treatment-card-description">
-                            Treatment for Stroke, Epilepsy, and Migraine. Our top-rated Neurologists in Noida specialize in advanced stroke treatment in G B Nagar.
+                            Consult an experienced neurologist in Greater Noida or Noida for stroke, epilepsy, migraine and memory disorders.
                         </p>
                         <a href="clinical-neurology" class="treatment-card-link">
                             Read More <i class="fas fa-arrow-right"></i>
@@ -355,7 +358,7 @@
                         </div>
                         <h3 class="treatment-card-title">Neurosurgery & Spine Surgery Unit</h3>
                         <p class="treatment-card-description">
-                            Brain Tumor Removal & Spinal Cord Surgery. Expert Neurosurgeons in Noida offering affordable Spine Surgery cost in Sector 41.
+                            Our neuro surgeons in Greater Noida and Noida perform brain tumor, aneurysm and spine surgeries using neuro-navigation.
                         </p>
                         <a href="neurosurgery-spine" class="treatment-card-link">
                             Read More <i class="fas fa-arrow-right"></i>
@@ -388,7 +391,7 @@
             <div class="section-header">
                 <h2 class="section-title">Why Choose Prayag for Neuroscience?</h2>
                 <p class="section-subtitle">
-                    We combine medical expertise, advanced technology, and compassionate care to offer advanced neurological treatment in the region.
+                    We combine medical expertise, advanced technology, and compassionate care to offer advanced neurological treatment in the region. Our brain specialist hospital in Noida (Sector 41) is easily accessible for patients across Noida and Greater Noida.
                 </p>
             </div>
 
@@ -623,6 +626,21 @@
                                 data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
                                     Symptoms vary depending on the tumor's location but may include persistent headaches (often worse in the morning), seizures, vision or hearing problems, balance issues, personality changes, and difficulty with speech or movement. Early diagnosis is key to effective treatment.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ 7 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqHeading7">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faqCollapse7" aria-expanded="false" aria-controls="faqCollapse7">
+                                    Do you have a neurologist in Greater Noida?
+                                </button>
+                            </h2>
+                            <div id="faqCollapse7" class="accordion-collapse collapse" aria-labelledby="faqHeading7"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes. Patients can consult our neurologist in Greater Noida at the Delta III branch, while complex procedures by our neuro surgeons are performed at both our Greater Noida and Noida centres. Book an appointment at either location.
                                 </div>
                             </div>
                         </div>
