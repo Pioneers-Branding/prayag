@@ -35,6 +35,30 @@ if (!$doctor) {
 
     <?php include 'header-links.php'; ?>
 
+    <style>
+        .specialization-list li {
+            align-items: flex-start;
+        }
+        .specialization-list li i {
+            margin-top: 4px;
+        }
+        .specialization-list li > div {
+            flex: 1;
+            min-width: 0;
+            line-height: 1.5;
+        }
+        .specialization-list li > div strong {
+            display: block;
+            color: #1e293b;
+            margin-bottom: 4px;
+        }
+        @media (max-width: 991px) {
+            .specialization-list {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
 
 
     <script type="application/ld+json">
@@ -174,16 +198,16 @@ if (!$doctor) {
                     <div class="content-section">
                         <h2 class="section-title">Specializations & Services</h2>
                         <ul class="specialization-list">
-                            <li><i class="fas fa-check-circle"></i> <strong>Newborn and Infant Care:</strong> Healthcare and management of newborn babies, including routine newborn assessment and common neonatal health concerns.</li>
-                            <li><i class="fas fa-check-circle"></i> <strong>Childhood Infections:</strong> Diagnosis and treatment of common childhood infections, including fever, cough, cold, respiratory infections, and gastrointestinal infections.</li>
-                            <li><i class="fas fa-check-circle"></i> <strong>Growth and Development Monitoring:</strong> Assessment of physical growth, developmental milestones, and nutritional status in children.</li>
-                            <li><i class="fas fa-check-circle"></i> <strong>Vaccination and Immunization:</strong> Providing age-appropriate vaccination and immunization guidance as per recommended schedules.</li>
-                            <li><i class="fas fa-check-circle"></i> <strong>Paediatric Nutrition:</strong> Nutritional counselling, breastfeeding guidance, complementary feeding, and management of nutritional deficiencies.</li>
-                            <li><i class="fas fa-check-circle"></i> <strong>Respiratory Disorders:</strong> Evaluation and management of childhood asthma, wheezing, bronchitis, and other respiratory conditions.</li>
-                            <li><i class="fas fa-check-circle"></i> <strong>Gastrointestinal Disorders:</strong> Management of diarrhoea, vomiting, constipation, abdominal pain, and digestive problems in children.</li>
-                            <li><i class="fas fa-check-circle"></i> <strong>Childhood Allergies:</strong> Evaluation and management of common childhood allergic conditions.</li>
-                            <li><i class="fas fa-check-circle"></i> <strong>Preventive Paediatric Healthcare:</strong> Routine health check-ups, disease prevention, and parental counselling.</li>
-                            <li><i class="fas fa-check-circle"></i> <strong>Adolescent Healthcare:</strong> Medical guidance and management of common health concerns during adolescence.</li>
+                            <li><i class="fas fa-check-circle"></i><div><strong>Newborn and Infant Care</strong>Healthcare and management of newborn babies, including routine newborn assessment and common neonatal health concerns.</div></li>
+                            <li><i class="fas fa-check-circle"></i><div><strong>Childhood Infections</strong>Diagnosis and treatment of common childhood infections, including fever, cough, cold, respiratory infections, and gastrointestinal infections.</div></li>
+                            <li><i class="fas fa-check-circle"></i><div><strong>Growth and Development Monitoring</strong>Assessment of physical growth, developmental milestones, and nutritional status in children.</div></li>
+                            <li><i class="fas fa-check-circle"></i><div><strong>Vaccination and Immunization</strong>Providing age-appropriate vaccination and immunization guidance as per recommended schedules.</div></li>
+                            <li><i class="fas fa-check-circle"></i><div><strong>Paediatric Nutrition</strong>Nutritional counselling, breastfeeding guidance, complementary feeding, and management of nutritional deficiencies.</div></li>
+                            <li><i class="fas fa-check-circle"></i><div><strong>Respiratory Disorders</strong>Evaluation and management of childhood asthma, wheezing, bronchitis, and other respiratory conditions.</div></li>
+                            <li><i class="fas fa-check-circle"></i><div><strong>Gastrointestinal Disorders</strong>Management of diarrhoea, vomiting, constipation, abdominal pain, and digestive problems in children.</div></li>
+                            <li><i class="fas fa-check-circle"></i><div><strong>Childhood Allergies</strong>Evaluation and management of common childhood allergic conditions.</div></li>
+                            <li><i class="fas fa-check-circle"></i><div><strong>Preventive Paediatric Healthcare</strong>Routine health check-ups, disease prevention, and parental counselling.</div></li>
+                            <li><i class="fas fa-check-circle"></i><div><strong>Adolescent Healthcare</strong>Medical guidance and management of common health concerns during adolescence.</div></li>
                         </ul>
                     </div>
 

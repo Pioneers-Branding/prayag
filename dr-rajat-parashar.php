@@ -35,6 +35,67 @@ if (!$doctor) {
 
     <?php include 'header-links.php'; ?>
 
+    <style>
+        .ent-service-card {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 18px 20px;
+            height: 100%;
+            color: #333;
+            transition: all 0.3s ease;
+        }
+        .ent-service-card:hover {
+            background: #e3f2fd;
+        }
+        .ent-service-card h4 {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 16px;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 12px;
+        }
+        .ent-service-card h4 i {
+            color: var(--prayag-teal);
+            font-size: 16px;
+            flex-shrink: 0;
+        }
+        .ent-service-card ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .ent-service-card ul li {
+            position: relative;
+            padding-left: 16px;
+            font-size: 14.5px;
+            line-height: 1.55;
+            color: #475569;
+            margin-bottom: 6px;
+        }
+        .ent-service-card ul li:last-child {
+            margin-bottom: 0;
+        }
+        .ent-service-card ul li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--prayag-teal);
+            font-weight: 700;
+        }
+        .ent-subgrid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 6px 20px;
+        }
+        @media (max-width: 767px) {
+            .ent-subgrid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
 
 
     <script type="application/ld+json">
@@ -173,13 +234,71 @@ if (!$doctor) {
                     <!-- Specializations -->
                     <div class="content-section">
                         <h2 class="section-title">Specializations & Services</h2>
-                        <ul class="specialization-list">
-                            <li><i class="fas fa-check-circle"></i> <strong>Ear Disorders:</strong> Ear infections and ear pain, hearing loss and hearing assessment, ear discharge and eardrum perforation, tinnitus (ringing in the ears), vertigo and balance disorders, wax removal and ear care</li>
-                            <li><i class="fas fa-check-circle"></i> <strong>Nose and Sinus Disorders:</strong> Sinusitis and chronic sinus infections, nasal blockage and breathing difficulties, Deviated Nasal Septum (DNS), allergic rhinitis and nasal allergies, nasal polyps, recurrent nosebleeds (epistaxis)</li>
-                            <li><i class="fas fa-check-circle"></i> <strong>Throat Disorders:</strong> Tonsillitis and enlarged tonsils, adenoid-related problems, sore throat and voice disorders, hoarseness and vocal cord problems, difficulty in swallowing, recurrent throat infections</li>
-                            <li><i class="fas fa-check-circle"></i> <strong>ENT Surgical Procedures:</strong> Tonsillectomy and Adenoidectomy, Septoplasty (DNS correction), Functional Endoscopic Sinus Surgery (FESS), Myringoplasty and other ear surgeries, nasal polyp removal, selected head and neck surgical procedures</li>
-                            <li><i class="fas fa-check-circle"></i> <strong>Head &amp; Neck Conditions:</strong> Salivary gland disorders, neck swellings and lumps, thyroid and related neck conditions (ENT evaluation), benign lesions of the oral cavity and throat</li>
-                        </ul>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="ent-service-card">
+                                    <h4><i class="fas fa-check-circle"></i> Ear Disorders</h4>
+                                    <ul>
+                                        <li>Ear infections and ear pain</li>
+                                        <li>Hearing loss and hearing assessment</li>
+                                        <li>Ear discharge and eardrum perforation</li>
+                                        <li>Tinnitus (ringing in the ears)</li>
+                                        <li>Vertigo and balance disorders</li>
+                                        <li>Wax removal and ear care</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="ent-service-card">
+                                    <h4><i class="fas fa-check-circle"></i> Nose and Sinus Disorders</h4>
+                                    <ul>
+                                        <li>Sinusitis and chronic sinus infections</li>
+                                        <li>Nasal blockage and breathing difficulties</li>
+                                        <li>Deviated Nasal Septum (DNS)</li>
+                                        <li>Allergic rhinitis and nasal allergies</li>
+                                        <li>Nasal polyps</li>
+                                        <li>Recurrent nosebleeds (Epistaxis)</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="ent-service-card">
+                                    <h4><i class="fas fa-check-circle"></i> Throat Disorders</h4>
+                                    <ul>
+                                        <li>Tonsillitis and enlarged tonsils</li>
+                                        <li>Adenoid-related problems</li>
+                                        <li>Sore throat and voice disorders</li>
+                                        <li>Hoarseness and vocal cord problems</li>
+                                        <li>Difficulty in swallowing</li>
+                                        <li>Recurrent throat infections</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="ent-service-card">
+                                    <h4><i class="fas fa-check-circle"></i> ENT Surgical Procedures</h4>
+                                    <ul>
+                                        <li>Tonsillectomy and Adenoidectomy</li>
+                                        <li>Septoplasty (DNS correction)</li>
+                                        <li>Functional Endoscopic Sinus Surgery (FESS)</li>
+                                        <li>Myringoplasty and other ear surgeries</li>
+                                        <li>Nasal polyp removal</li>
+                                        <li>Selected head and neck surgical procedures</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="ent-service-card">
+                                    <h4><i class="fas fa-check-circle"></i> Head &amp; Neck Conditions</h4>
+                                    <ul class="ent-subgrid">
+                                        <li>Salivary gland disorders</li>
+                                        <li>Neck swellings and lumps</li>
+                                        <li>Thyroid and related neck conditions (ENT evaluation)</li>
+                                        <li>Benign lesions of the oral cavity and throat</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
                     </div>
 
                 </div>
