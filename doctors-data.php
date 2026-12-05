@@ -489,8 +489,8 @@ $doctors = [
         'gender' => 'male',
         'availability' => 'today',
         'availability_text' => 'Available Today',
-        'image' => 'assets/images/doctors/male-avatar-img.jpeg',
-        'image_small' => 'assets/images/doctors/male-avatar-img.jpeg',
+        'image' => 'assets/images/doctors/dr-hemant.webp',
+        'image_small' => 'assets/images/doctors/small/dr-hemant.webp',
     ],
     [
         'id' => 'dr-sharat-kumar-garg',
@@ -567,8 +567,8 @@ $doctors = [
         'gender' => 'male',
         'availability' => 'today',
         'availability_text' => 'Available Today',
-        'image' => 'assets/images/doctors/male-avatar-img.jpeg',
-        'image_small' => 'assets/images/doctors/male-avatar-img.jpeg',
+        'image' => 'assets/images/doctors/dr-sachin-tiwari.webp',
+        'image_small' => 'assets/images/doctors/small/dr-sachin-tiwari.webp',
     ],
     [
         'id' => 'dr-pankaj-kumar',
@@ -580,8 +580,8 @@ $doctors = [
         'gender' => 'male',
         'availability' => 'today',
         'availability_text' => 'Available Today',
-        'image' => 'assets/images/doctors/male-avatar-img.jpeg',
-        'image_small' => 'assets/images/doctors/male-avatar-img.jpeg',
+        'image' => 'assets/images/doctors/dr-pankaj-kumar.webp',
+        'image_small' => 'assets/images/doctors/small/dr-pankaj-kumar.webp',
     ],
     [
         'id' => 'dr-ankur',
