@@ -606,8 +606,8 @@ $doctors = [
         'gender' => 'female',
         'availability' => 'today',
         'availability_text' => 'Available Today',
-        'image' => 'assets/images/doctors/female-avatar-img.jpeg',
-        'image_small' => 'assets/images/doctors/female-avatar-img.jpeg',
+        'image' => 'assets/images/doctors/dr-deepti.webp',
+        'image_small' => 'assets/images/doctors/small/dr-deepti.webp',
     ],
     [
         'id' => 'dr-rajat-parashar',
@@ -619,8 +619,8 @@ $doctors = [
         'gender' => 'male',
         'availability' => 'today',
         'availability_text' => 'Available Today',
-        'image' => 'assets/images/doctors/male-avatar-img.jpeg',
-        'image_small' => 'assets/images/doctors/male-avatar-img.jpeg',
+        'image' => 'assets/images/doctors/dr-rajat.webp',
+        'image_small' => 'assets/images/doctors/small/dr-rajat.webp',
     ],
 ];
 
