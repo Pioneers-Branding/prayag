@@ -515,8 +515,8 @@ $doctors = [
         'gender' => 'female',
         'availability' => 'today',
         'availability_text' => 'Available Today',
-        'image' => 'assets/images/doctors/female-avatar-img.jpeg',
-        'image_small' => 'assets/images/doctors/female-avatar-img.jpeg',
+        'image' => 'assets/images/doctors/dr-sushma-manral.webp',
+        'image_small' => 'assets/images/doctors/small/dr-sushma-manral.webp',
     ],
     [
         'id' => 'dr-shaily-singhania',

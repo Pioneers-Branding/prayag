@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Urology & Urodynamics - Kidney & Prostate Care | Prayag Hospital</title>
+    <title>Urology & Kidney Stone Treatment in Noida | Prayag Hospital</title>
+    <meta name="description" content="Best urology doctor in Noida? Prayag offers RIRS & PCNL kidney stone treatment, laser prostate surgery & urodynamics, plus a urology hospital in Greater Noida.">
 
     <?php include 'header-links.php'; ?>
 

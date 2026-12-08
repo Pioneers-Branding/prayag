@@ -5,8 +5,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>General & Laparoscopic Surgeon in Noida | Prayag</title>
-    <meta name="description" content="Advanced general & laparoscopic (keyhole) surgery in Noida - hernia, gallbladder & appendix procedures at Prayag Hospital. Consult a surgeon.">
+    <title>General & Laparoscopic Surgery Hospital in Noida | Prayag</title>
+    <meta name="description" content="Best laparoscopic surgeon in Noida? Prayag Hospital's general & laparoscopic surgery specialists treat gallstones, hernia, appendicitis, piles & fistula.">
     <meta name="keywords" content="laparoscopic surgeon in noida, general surgeon noida, hernia surgery noida, gallbladder surgery noida">
 
     <?php include 'header-links.php'; ?>

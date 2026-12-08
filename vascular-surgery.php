@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vascular Surgeon in Noida | Varicose Veins | Prayag</title>
+    <title>Vascular Surgery Specialists in Noida | Prayag Hospital</title>
+    <meta name="description" content="Need the best vascular surgeon in Noida? Our vascular surgery doctors treat varicose veins, DVT, diabetic foot, aneurysms & dialysis access at Prayag Hospital.">
 
     <?php include 'header-links.php'; ?>
 

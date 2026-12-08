@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Plastic & Cosmetic Surgeon in Noida | Prayag Hospital</title>
+    <meta name="description" content="Consult a plastic & cosmetic surgeon in Noida at Prayag Hospital for rhinoplasty, liposuction, breast surgery, gynecomastia, burn and scar reconstruction.">
 
     <?php include 'header-links.php'; ?>
 
