@@ -476,8 +476,8 @@ $doctors = [
         'gender' => 'male',
         'availability' => 'today',
         'availability_text' => 'Available Today',
-        'image' => 'assets/images/doctors/male-avatar-img.jpeg',
-        'image_small' => 'assets/images/doctors/male-avatar-img.jpeg',
+        'image' => 'assets/images/doctors/dr-ankit-gupta.webp',
+        'image_small' => 'assets/images/doctors/small/dr-ankit-gupta.webp',
     ],
     [
         'id' => 'dr-hemant-mehta',
@@ -541,8 +541,8 @@ $doctors = [
         'gender' => 'male',
         'availability' => 'today',
         'availability_text' => 'Available Today',
-        'image' => 'assets/images/doctors/male-avatar-img.jpeg',
-        'image_small' => 'assets/images/doctors/male-avatar-img.jpeg',
+        'image' => 'assets/images/doctors/dr-tathagat.webp',
+        'image_small' => 'assets/images/doctors/small/dr-tathagat.webp',
     ],
     [
         'id' => 'dr-ayush-saxena',
