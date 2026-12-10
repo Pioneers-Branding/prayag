@@ -11,6 +11,60 @@
 
     <?php include 'header-links.php'; ?>
 
+    <style>
+        .job-card {
+            gap: 16px;
+        }
+        .job-info {
+            flex: 1 1 320px;
+            min-width: 0;
+        }
+        .job-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 20px;
+        }
+        .job-meta span {
+            margin-right: 0;
+        }
+        .job-highlights-title {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: #1e293b;
+            margin-top: 12px;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+        }
+        .job-highlights {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 4px 20px;
+            font-size: 0.88rem;
+            color: #475569;
+        }
+        .job-highlights li {
+            display: flex;
+            align-items: flex-start;
+            gap: 7px;
+            line-height: 1.45;
+        }
+        .job-highlights li i {
+            color: var(--prayag-green);
+            margin-top: 4px;
+            font-size: 0.78rem;
+            flex-shrink: 0;
+        }
+        @media (max-width: 767px) {
+            .job-highlights {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
     <script type="application/ld+json">
     {
       "@context": "https://schema.org/",
@@ -124,6 +178,56 @@
                 </div>
 
                 <div class="job-list">
+                    <!-- Job - Radiology Medical Transcriptionist -->
+                    <div class="job-card">
+                        <div class="job-info">
+                            <h4>Radiology Medical Transcriptionist <span class="badge ms-2"
+                                    style="background:#dc3545;font-size:0.65rem;vertical-align:middle;">URGENT</span>
+                            </h4>
+                            <div class="job-meta">
+                                <span><i class="fas fa-laptop-medical"></i> Typing of Radiology Reports (Ultrasound, CT, X-Ray)</span>
+                                <span><i class="fas fa-briefcase"></i> 1 Year to 10 Years Experience</span>
+                                <span><i class="fas fa-graduation-cap"></i> 12th &amp; Graduate</span>
+                                <span><i class="fas fa-clock"></i> Immediate Joining</span>
+                            </div>
+                            <div class="job-highlights-title">Key Skills</div>
+                            <ul class="job-highlights">
+                                <li><i class="fas fa-check-circle"></i><span>Typing in Radiology Reports (Ultrasound, CT, X-Ray)</span></li>
+                                <li><i class="fas fa-check-circle"></i><span>Accuracy &amp; Attention to Detail</span></li>
+                                <li><i class="fas fa-check-circle"></i><span>Good Communication Skills</span></li>
+                                <li><i class="fas fa-check-circle"></i><span>Knowledge of Medical Terminology (Preferred)</span></li>
+                            </ul>
+                        </div>
+                        <div class="job-action mt-3 mt-md-0">
+                            <a href="#applicationForm" class="btn-appointment btn-sm apply-job-btn" data-position="Radiology Medical Transcriptionist">Apply Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Job - Sales & Marketing Executive -->
+                    <div class="job-card">
+                        <div class="job-info">
+                            <h4>Sales &amp; Marketing Executive <span class="badge ms-2"
+                                    style="background:#dc3545;font-size:0.65rem;vertical-align:middle;">URGENT</span>
+                            </h4>
+                            <div class="job-meta">
+                                <span><i class="fas fa-briefcase"></i> 1 Year to 6 Years Experience</span>
+                                <span><i class="fas fa-graduation-cap"></i> 12th or Graduate (Any Stream)</span>
+                                <span><i class="fas fa-car"></i> Conveyance: ₹5,000/- (Separate)</span>
+                                <span><i class="fas fa-clock"></i> Immediate Joining</span>
+                            </div>
+                            <div class="job-highlights-title">Key Responsibilities</div>
+                            <ul class="job-highlights">
+                                <li><i class="fas fa-check-circle"></i><span>Promote hospital services &amp; facilities</span></li>
+                                <li><i class="fas fa-check-circle"></i><span>Build and maintain strong client relationships</span></li>
+                                <li><i class="fas fa-check-circle"></i><span>Achieve sales &amp; marketing targets</span></li>
+                                <li><i class="fas fa-check-circle"></i><span>Support business growth and brand visibility</span></li>
+                            </ul>
+                        </div>
+                        <div class="job-action mt-3 mt-md-0">
+                            <a href="#applicationForm" class="btn-appointment btn-sm apply-job-btn" data-position="Sales & Marketing Executive">Apply Now</a>
+                        </div>
+                    </div>
+
                     <!-- Job 13 - Staff Nurse -->
                     <div class="job-card">
                         <div class="job-info">
@@ -413,6 +517,8 @@
                                             <label class="form-label">Position Applied For</label>
                                             <select name="position" class="form-select">
                                                 <option selected>Select Position</option>
+                                                <option value="Radiology Medical Transcriptionist">Radiology Medical Transcriptionist</option>
+                                                <option value="Sales & Marketing Executive">Sales &amp; Marketing Executive</option>
                                                 <option value="Emergency Incharge">Emergency Incharge</option>
                                                 <option value="Emergency Doctor">Emergency Doctor</option>
                                                 <option value="ICU Incharge">ICU Incharge</option>
@@ -472,6 +578,16 @@
     </main>
 
     <?php include 'footer-links.php'; ?>
+    <script>
+        document.querySelectorAll('.apply-job-btn').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                var posSelect = document.querySelector('select[name="position"]');
+                if (posSelect && this.dataset.position) {
+                    posSelect.value = this.dataset.position;
+                }
+            });
+        });
+    </script>
 </body>
 
 </html>
