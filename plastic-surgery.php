@@ -55,6 +55,9 @@
                         <p class="hero-subtitle" style="color:#000 !important">
                             Prayag Hospital offers world-class expertise in both cosmetic enhancements and complex reconstructive surgeries. We combine surgical precision with artistic finesse to restore form, function, and confidence.
                         </p>
+                        <p class="hero-subtitle" style="color:#000 !important">
+                            As a multispeciality plastic surgery hospital in Noida, Prayag Hospital provides both cosmetic procedures and reconstructive surgery for burns, trauma and congenital conditions.
+                        </p>
 
                         <!-- CTA Buttons -->
                         <div class="hero-cta-buttons">
@@ -78,7 +81,7 @@
                         <div class="hero-image-wrapper">
                             <div class="hero-image-container">
                                 <img src="assets/images/Plastic-Surgery-thumb.webp"
-                                    alt="Plastic Surgery at Prayag Hospital" class="hero-image">
+                                    alt="Plastic and cosmetic surgery at Prayag Hospital, Noida" class="hero-image">
                             </div>
                         </div>
                     </div>
@@ -380,7 +383,7 @@
     <section class="why-choose-section" id="why-choose-us">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Why Choose Prayag for Plastic Surgery?</h2>
+                <h2 class="section-title">Why Choose Prayag as Your Plastic Surgery Hospital in Noida?</h2>
                 <p class="section-subtitle">
                     We deliver exceptional aesthetic and reconstructive results with a focus on safety and ethics.
                 </p>
@@ -455,7 +458,7 @@
     <section class="doctors-section" id="doctors">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Our Plastic Surgeons</h2>
+                <h2 class="section-title">Our Plastic &amp; Cosmetic Surgeons in Noida</h2>
                 <p class="section-subtitle">
                     Meet the experts dedicated to restoring form and enhancing beauty.
                 </p>
@@ -614,6 +617,38 @@
                                 data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
                                     Women with overly large breasts causing back/neck pain, skin irritation, or posture issues are good candidates. Men with gynecomastia (enlarged male breasts) can also benefit from reduction surgery.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 7 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqHeading7">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faqCollapse7" aria-expanded="false" aria-controls="faqCollapse7">
+                                    What is the difference between a plastic surgeon and a cosmetic surgeon?
+                                </button>
+                            </h2>
+                            <div id="faqCollapse7" class="accordion-collapse collapse" aria-labelledby="faqHeading7"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    In India, a plastic surgeon holds an MCh or DNB in Plastic and Reconstructive Surgery. This super-speciality training covers both reconstructive surgery, for burns, injuries and congenital conditions, and aesthetic (cosmetic) procedures such as rhinoplasty and liposuction. &ldquo;Cosmetic surgeon&rdquo; describes the type of work a doctor does rather than a separate super-speciality qualification. Before any cosmetic procedure, check that your surgeon holds a recognised plastic surgery qualification.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 8 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqHeading8">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faqCollapse8" aria-expanded="false" aria-controls="faqCollapse8">
+                                    How do I choose a plastic surgeon in Noida?
+                                </button>
+                            </h2>
+                            <div id="faqCollapse8" class="accordion-collapse collapse" aria-labelledby="faqHeading8"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Check that the surgeon holds an MCh or DNB in Plastic Surgery, and ask how often they perform the procedure you are considering. A good consultation should cover realistic results, possible risks and recovery time. The procedure should be done in an accredited hospital. Prayag Hospital is NABH and NABL accredited, and you can read about our plastic surgeons on this page.
                                 </div>
                             </div>
                         </div>

@@ -55,6 +55,9 @@
                         <p class="hero-subtitle" style="color:#000 !important">
                             Prayag Hospital's Department of Vascular Surgery specializes in treating diseases of the blood vessels including arteries and veins. Our vascular surgeons perform both open surgical and minimally invasive endovascular procedures for conditions like varicose veins, aneurysms, and peripheral artery disease.
                         </p>
+                        <p class="hero-subtitle" style="color:#000 !important">
+                            Our vascular surgery doctors in Noida work alongside diabetologists, cardiologists and nephrologists, so patients with diabetes, kidney disease or heart conditions receive coordinated care.
+                        </p>
 
                         <!-- CTA Buttons -->
                         <div class="hero-cta-buttons">
@@ -448,7 +451,7 @@
     <section class="doctors-section" id="doctors">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Our Vascular Surgeons</h2>
+                <h2 class="section-title">Our Vascular Surgeons in Noida</h2>
                 <p class="section-subtitle">
                     Meet our team of vascular surgery specialists.
                 </p>
@@ -598,6 +601,21 @@
                                 data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
                                     Pain in legs while walking (claudication), non-healing wounds, cold feet, and discoloration are common signs of poor blood circulation.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqHeading7">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faqCollapse7" aria-expanded="false" aria-controls="faqCollapse7">
+                                    When should I see a vascular surgeon?
+                                </button>
+                            </h2>
+                            <div id="faqCollapse7" class="accordion-collapse collapse" aria-labelledby="faqHeading7"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    See a vascular surgeon if you have leg pain or cramping when walking that eases with rest, a foot or leg wound that is not healing, swollen or bulging veins, skin discoloration around the ankles, or cold or numb feet. People with diabetes should have a foot wound checked early. Sudden pain and swelling in one leg can be a sign of deep vein thrombosis (DVT) and needs medical attention the same day; if it comes with breathlessness or chest pain, go to an emergency department immediately.
                                 </div>
                             </div>
                         </div>

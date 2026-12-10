@@ -50,10 +50,13 @@
                     <!-- Left Column: Text Content -->
                     <div class="col-lg-7 col-md-12">
                         <h1 class="hero-main-title">
-                            Advanced Urology & Urodynamics Centre
+                            Advanced Urology & Urodynamics Centre in Noida
                         </h1>
                         <p class="hero-subtitle" style="color:#000 !important">
                             Prayag Hospital provides comprehensive world-class care for all urological conditions. We specialize in minimally invasive management of kidney stones, prostate enlargement, and urological cancers using the latest laser and various robotic technologies.
+                        </p>
+                        <p class="hero-subtitle" style="color:#000 !important">
+                            The Department of Urology &amp; Urodynamics at Prayag Hospital, Sector 41, Noida, offers diagnosis and minimally invasive treatment for kidney stones, prostate enlargement and other urinary tract conditions.
                         </p>
 
                         <!-- CTA Buttons -->
@@ -78,7 +81,7 @@
                         <div class="hero-image-wrapper">
                             <div class="hero-image-container">
                                 <img src="assets/images/Urology-urodynamics-thumb.webp"
-                                    alt="Urology Care at Prayag Hospital" class="hero-image">
+                                    alt="Urology care at Prayag Hospital, Noida" class="hero-image">
                             </div>
                         </div>
                     </div>
@@ -172,7 +175,7 @@
     <section class="overview-section" id="overview">
         <div class="container">
             <div class="overview-content">
-                <h2 class="overview-heading">Expert Care for Urinary Tract Health</h2>
+                <h2 class="overview-heading">Expert Urology Care in Noida &amp; Greater Noida</h2>
                 <p class="overview-text">
                     The Department of Urology & Urodynamics at Prayag Hospital offers advanced diagnostic and therapeutic services for diseases of the male and female urinary tract and the male reproductive organs. We are pioneers in Endo-urology, Laparoscopic Urology, and Laser Urology, providing minimally invasive solutions for faster recovery.
                 </p>
@@ -301,7 +304,7 @@
                         <div class="treatment-card-icon">
                             <i class="fas fa-radiation"></i>
                         </div>
-                        <h3 class="treatment-card-title">RIRS (Laser Stone Surgery)</h3>
+                        <h3 class="treatment-card-title">Kidney Stone Treatment: RIRS &amp; PCNL</h3>
                         <p class="treatment-card-description">
                             Retrograde Intrarenal Surgery using a flexible scope and laser to crush kidney stones into dust without any cuts.
                         </p>
@@ -372,6 +375,18 @@
                         </p>
                     </div>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kidney Stone Treatment Section -->
+    <section class="overview-section" id="kidney-stone-treatment">
+        <div class="container">
+            <div class="overview-content mb-0">
+                <h2 class="overview-heading">Kidney Stone Treatment in Noida</h2>
+                <p class="overview-text mb-0">
+                    Our urology team treats kidney stones using laser-based RIRS and PCNL, chosen according to the size and position of the stone. Our 24/7 Stone Clinic is available for patients with sudden stone pain.
+                </p>
             </div>
         </div>
     </section>
@@ -455,7 +470,7 @@
     <section class="doctors-section" id="doctors">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Our Urologists</h2>
+                <h2 class="section-title">Our Urology Doctors in Noida</h2>
                 <p class="section-subtitle">
                     Meet our team of specialists dedicated to your urological health.
                 </p>
@@ -614,6 +629,22 @@
                                 data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
                                     Blood in urine (hematuria) should never be ignored. It can be caused by infections, stones, or more serious conditions like bladder or kidney tumors. You should see a urologist immediately for evaluation.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 7 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqHeading7">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faqCollapse7" aria-expanded="false" aria-controls="faqCollapse7">
+                                    Can patients from Greater Noida get urology treatment at Prayag Hospital?
+                                </button>
+                            </h2>
+                            <div id="faqCollapse7" class="accordion-collapse collapse" aria-labelledby="faqHeading7"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes. Patients from Greater Noida can consult our urology team at Prayag Hospital, Sector 41, Noida, for kidney stones, prostate problems, urinary tract infections and other urinary conditions. Our 24/7 Stone Clinic is available for patients with sudden kidney stone pain.
                                 </div>
                             </div>
                         </div>

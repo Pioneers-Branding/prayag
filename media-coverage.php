@@ -922,7 +922,9 @@ $podcasts = [
                             <div class="col-lg-4 col-md-6 col-12">
                                 <article class="blog-post-card h-100">
                                     <div class="blog-post-image">
-                                        <img src="<?php echo $press['image']; ?>" alt="<?php echo htmlspecialchars($press['title']); ?>" loading="lazy" referrerpolicy="no-referrer">
+                                        <img src="<?php echo $press['image']; ?>"
+                                            alt="<?php echo htmlspecialchars($press['title']); ?>" loading="lazy"
+                                            referrerpolicy="no-referrer">
                                         <div class="blog-category-badge"><?php echo $press['source']; ?></div>
                                     </div>
                                     <div class="blog-post-content d-flex flex-column h-100" style="min-height: 250px;">

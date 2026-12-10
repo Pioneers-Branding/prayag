@@ -58,6 +58,9 @@
                             Minimally invasive surgical solutions for faster recovery and minimal scarring. 
                             Our expert surgeons specialize in complex abdominal procedures, hernia repairs, and trauma care.
                         </p>
+                        <p class="hero-subtitle" style="color:#000 !important">
+                            Prayag Hospital's general and laparoscopic surgery department in Noida combines modular operating theatres, HD laparoscopic units and round-the-clock emergency surgery with ICU support.
+                        </p>
 
                         <!-- CTA Buttons -->
                         <div class="hero-cta-buttons">
@@ -85,7 +88,7 @@
                         <div class="hero-image-wrapper">
                             <div class="hero-image-container">
                                 <img src="assets/images/laparoscopic-surge-thumb.webp"
-                                    alt="Advanced Surgery at Prayag Hospital" class="hero-image">
+                                    alt="Advanced general and laparoscopic surgery at Prayag Hospital, Noida" class="hero-image">
                             </div>
                         </div>
                     </div>
@@ -414,7 +417,7 @@
     <section class="why-choose-section" id="why-choose-us">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Why Choose Prayag for Surgery?</h2>
+                <h2 class="section-title">Why Choose Prayag for General &amp; Laparoscopic Surgery in Noida?</h2>
                 <p class="section-subtitle">
                     We ensure patient safety and comfort with advanced surgical care.
                 </p>
@@ -495,7 +498,7 @@
     <section class="doctors-section" id="doctors">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Our Surgeons</h2>
+                <h2 class="section-title">Our General &amp; Laparoscopic Surgery Specialists in Noida</h2>
                 <p class="section-subtitle">
                     Meet our team of experienced General & Laparoscopic Surgeons.
                 </p>
@@ -644,6 +647,22 @@
                                 data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
                                     Pre-surgery preparations include blood tests, medical fitness clearance, and fasting for a specific period (usually 6-8 hours) before the procedure. Your surgeon will provide detailed instructions based on your specific surgery.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 7 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqHeading7">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faqCollapse7" aria-expanded="false" aria-controls="faqCollapse7">
+                                    How do I choose the best laparoscopic surgeon in Noida?
+                                </button>
+                            </h2>
+                            <div id="faqCollapse7" class="accordion-collapse collapse" aria-labelledby="faqHeading7"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Ask how often the surgeon performs your procedure laparoscopically, whether it is gallbladder removal, hernia repair or appendix surgery. Check that the hospital has ICU support and emergency surgical cover in case complications arise. Also ask whether keyhole surgery suits your case: it is suitable for many patients, but some need open surgery depending on their condition. At Prayag Hospital, Noida, our general and laparoscopic surgeons are supported by round-the-clock emergency surgery and ICU care.
                                 </div>
                             </div>
                         </div>
