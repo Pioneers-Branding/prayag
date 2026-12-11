@@ -49,7 +49,7 @@ $doctors = [
         'gender' => 'male',
         'availability' => 'week',
         'image' => 'assets/images/doctors/dr-ankur-upadhayay.webp',
-        'image_small' => 'assets/images/doctors/small/dr-ankur-upadhayay.webp',
+        'image_small' => 'assets/images/doctors/small/dr-ankur-upadhayay.png',
     ],
     [
         'id' => 'dr-sachin-kumar',
