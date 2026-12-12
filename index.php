@@ -1078,22 +1078,22 @@
                         <!-- Large Blog Card 1 -->
                         <div class="blog-card-large">
                             <div class="blog-image-large">
-                                <a href="brain-specialist-neurology-hospital-noida">
+                                <a href="best-gynaecologist-in-noida">
                                     <img loading="lazy" decoding="async"
-                                        src="assets/images/blog/Brain-Specialist-Hospital-1.webp"
-                                        alt="Brain Specialist Hospital in Noida">
+                                        src="assets/images/blog/Gynaecologist-for-Pregnancy-Women%E2%80%99s-Healthcare.webp"
+                                        alt="Best Gynaecologist in Noida">
                                 </a>
                             </div>
                             <div class="blog-content-large">
                                 <h3 class="blog-title-large">
-                                    <a href="brain-specialist-neurology-hospital-noida"
+                                    <a href="best-gynaecologist-in-noida"
                                         style="color:inherit; text-decoration:none;">
-                                        Neurologist or Neurosurgeon: Who Should You Consult in Noida?
+                                        Choosing the Right Gynaecologist for Pregnancy &amp; Women&rsquo;s Healthcare
                                     </a>
                                 </h3>
                                 <div class="blog-meta">
-                                    <span class="blog-date">Nov 28, 2026</span>
-                                    <a href="brain-specialist-neurology-hospital-noida" class="blog-read-more">
+                                    <span class="blog-date">Dec 12, 2026</span>
+                                    <a href="best-gynaecologist-in-noida" class="blog-read-more">
                                         Read More
                                         <i class="fas fa-arrow-right"></i>
                                     </a>
@@ -1107,22 +1107,22 @@
                         <!-- Large Blog Card 2 -->
                         <div class="blog-card-large">
                             <div class="blog-image-large">
-                                <a href="general-anesthesia-services-noida">
+                                <a href="prayag-hospital-noida-orthopedic-joint-replacement">
                                     <img loading="lazy" decoding="async"
-                                        src="assets/images/blog/Anesthesiology-Services-at-Prayag-Hospital-1.webp"
-                                        alt="General Anesthesia Services in Noida">
+                                        src="assets/images/blog/Orthopedic-Care-Joint-Replacement-at-Prayag-Hospital,-Noida.webp"
+                                        alt="Orthopedic Care and Joint Replacement in Noida">
                                 </a>
                             </div>
                             <div class="blog-content-large">
                                 <h3 class="blog-title-large">
-                                    <a href="general-anesthesia-services-noida"
+                                    <a href="prayag-hospital-noida-orthopedic-joint-replacement"
                                         style="color:inherit; text-decoration:none;">
-                                        General Anesthesia Services in Noida: Anesthesiology Guide
+                                        Orthopedic Care &amp; Joint Replacement at Prayag Hospital, Noida: When Do You Need a Specialist?
                                     </a>
                                 </h3>
                                 <div class="blog-meta">
-                                    <span class="blog-date">Nov 28, 2026</span>
-                                    <a href="general-anesthesia-services-noida" class="blog-read-more">
+                                    <span class="blog-date">Dec 12, 2026</span>
+                                    <a href="prayag-hospital-noida-orthopedic-joint-replacement" class="blog-read-more">
                                         Read More
                                         <i class="fas fa-arrow-right"></i>
                                     </a>
@@ -1138,22 +1138,22 @@
                             <div class="blog-card-compact">
                                 <div class="blog-compact-wrapper">
                                     <div class="blog-image-compact">
-                                        <a href="physiotherapy-in-noida">
+                                        <a href="cancer-treatment-noida-chemotherapy-surgery-radiation">
                                             <img loading="lazy" decoding="async"
-                                                src="assets/images/blog/Physiotherapy-Services-in-Noida-1.webp"
-                                                alt="Physiotherapy in Noida">
+                                                src="assets/images/blog/Cancer-Treatment-Chemotherapy,-Surgery-Radiation-Therapy.webp"
+                                                alt="Cancer Treatment in Noida">
                                         </a>
                                     </div>
                                     <div class="blog-content-compact">
                                         <h4 class="blog-title-compact">
-                                            <a href="physiotherapy-in-noida"
+                                            <a href="cancer-treatment-noida-chemotherapy-surgery-radiation"
                                                 style="color:inherit; text-decoration:none;">
-                                                Physiotherapy in Noida: Back Pain &amp; Rehabilitation Guide
+                                                Cancer Treatment: Chemotherapy, Surgery &amp; Radiation
                                             </a>
                                         </h4>
                                         <div class="blog-meta-compact">
-                                            <span class="blog-date-compact">Nov 28, 2026</span>
-                                            <a href="physiotherapy-in-noida" class="blog-read-more-compact">
+                                            <span class="blog-date-compact">Dec 12, 2026</span>
+                                            <a href="cancer-treatment-noida-chemotherapy-surgery-radiation" class="blog-read-more-compact">
                                                 Read More
                                                 <i class="fas fa-arrow-right"></i>
                                             </a>
@@ -1166,21 +1166,22 @@
                             <div class="blog-card-compact">
                                 <div class="blog-compact-wrapper">
                                     <div class="blog-image-compact">
-                                        <a href="icu-support-in-noida">
+                                        <a href="brain-specialist-neurology-hospital-noida">
                                             <img loading="lazy" decoding="async"
-                                                src="assets/images/blog/icu-support-in-noida.webp"
-                                                alt="ICU Support in Noida">
+                                                src="assets/images/blog/Brain-Specialist-Hospital-1.webp"
+                                                alt="Brain Specialist Hospital in Noida">
                                         </a>
                                     </div>
                                     <div class="blog-content-compact">
                                         <h4 class="blog-title-compact">
-                                            <a href="icu-support-in-noida" style="color:inherit; text-decoration:none;">
-                                                ICU Support in Noida: Critical Care &amp; ICU Home Care
+                                            <a href="brain-specialist-neurology-hospital-noida"
+                                                style="color:inherit; text-decoration:none;">
+                                                Neurologist or Neurosurgeon: Who Should You Consult in Noida?
                                             </a>
                                         </h4>
                                         <div class="blog-meta-compact">
-                                            <span class="blog-date-compact">Nov 11, 2026</span>
-                                            <a href="icu-support-in-noida" class="blog-read-more-compact">
+                                            <span class="blog-date-compact">Nov 28, 2026</span>
+                                            <a href="brain-specialist-neurology-hospital-noida" class="blog-read-more-compact">
                                                 Read More
                                                 <i class="fas fa-arrow-right"></i>
                                             </a>
@@ -1193,23 +1194,22 @@
                             <div class="blog-card-compact">
                                 <div class="blog-compact-wrapper">
                                     <div class="blog-image-compact">
-                                        <a href="ct-scan-types-uses-preparation-safety">
+                                        <a href="general-anesthesia-services-noida">
                                             <img loading="lazy" decoding="async"
-                                                src="assets/images/blog/ct-scan-type.webp"
-                                                alt="CT Scan: Types, Uses, Preparation and Safety">
+                                                src="assets/images/blog/Anesthesiology-Services-at-Prayag-Hospital-1.webp"
+                                                alt="General Anesthesia Services in Noida">
                                         </a>
                                     </div>
                                     <div class="blog-content-compact">
                                         <h4 class="blog-title-compact">
-                                            <a href="ct-scan-types-uses-preparation-safety"
+                                            <a href="general-anesthesia-services-noida"
                                                 style="color:inherit; text-decoration:none;">
-                                                CT Scan: Types, Uses, Preparation &amp; Safety
+                                                General Anesthesia Services in Noida: Anesthesiology Guide
                                             </a>
                                         </h4>
                                         <div class="blog-meta-compact">
-                                            <span class="blog-date-compact">Nov 03, 2026</span>
-                                            <a href="ct-scan-types-uses-preparation-safety"
-                                                class="blog-read-more-compact">
+                                            <span class="blog-date-compact">Nov 28, 2026</span>
+                                            <a href="general-anesthesia-services-noida" class="blog-read-more-compact">
                                                 Read More
                                                 <i class="fas fa-arrow-right"></i>
                                             </a>

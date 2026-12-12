@@ -83,6 +83,84 @@
 
                     <!-- Blog Posts Grid -->
                     <div class="blog-posts-grid" id="blogPostsGrid">
+                        <!-- Blog Post: Best Gynaecologist in Noida -->
+                        <article class="blog-post-card" data-category="womens-health" data-date="2026-12-12" data-popularity="1640">
+                            <a href="best-gynaecologist-in-noida" class="blog-post-image">
+                                <img src="assets/images/blog/Gynaecologist-for-Pregnancy-Women%E2%80%99s-Healthcare.webp"
+                                    alt="Choosing the Right Gynaecologist for Pregnancy and Women's Healthcare - Prayag Hospital Noida" loading="lazy">
+                            </a>
+                            <div class="blog-post-content">
+                                <div class="blog-post-meta">
+                                    <span class="meta-item"><i class="far fa-calendar"></i> Dec 12, 2026</span>
+                                    <span class="meta-item"><i class="far fa-clock"></i> 8 min read</span>
+                                    <span class="meta-item"><i class="far fa-eye"></i> 1,640 views</span>
+                                </div>
+                                <h3 class="blog-post-title">
+                                    <a href="best-gynaecologist-in-noida">Choosing the Right Gynaecologist for Pregnancy &amp; Women&rsquo;s Healthcare</a>
+                                </h3>
+                                <p class="blog-post-excerpt">Need a gynaecologist in Sector 41? Know when to consult one, what good pregnancy care involves and the maternity services at Prayag Hospital, Noida.</p>
+                                <div class="blog-post-footer">
+                                    <div class="author-info">
+                                        <img src="assets/images/favicon.png" alt="Obstetrics &amp; Gynaecology Dept" class="author-avatar">
+                                        <span>Obstetrics &amp; Gynaecology</span>
+                                    </div>
+                                    <a href="best-gynaecologist-in-noida" class="btn-read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Blog Post: Orthopedic Care & Joint Replacement in Noida -->
+                        <article class="blog-post-card" data-category="orthopaedics" data-date="2026-12-12" data-popularity="1630">
+                            <a href="prayag-hospital-noida-orthopedic-joint-replacement" class="blog-post-image">
+                                <img src="assets/images/blog/Orthopedic-Care-Joint-Replacement-at-Prayag-Hospital,-Noida.webp"
+                                    alt="Orthopedic Care and Joint Replacement at Prayag Hospital, Noida" loading="lazy">
+                            </a>
+                            <div class="blog-post-content">
+                                <div class="blog-post-meta">
+                                    <span class="meta-item"><i class="far fa-calendar"></i> Dec 12, 2026</span>
+                                    <span class="meta-item"><i class="far fa-clock"></i> 8 min read</span>
+                                    <span class="meta-item"><i class="far fa-eye"></i> 1,630 views</span>
+                                </div>
+                                <h3 class="blog-post-title">
+                                    <a href="prayag-hospital-noida-orthopedic-joint-replacement">Orthopedic Care &amp; Joint Replacement at Prayag Hospital, Noida: When Do You Need a Specialist?</a>
+                                </h3>
+                                <p class="blog-post-excerpt">Joint pain that won't go away? Know the warning signs, when joint replacement is needed and how to choose a hospital in Noida.</p>
+                                <div class="blog-post-footer">
+                                    <div class="author-info">
+                                        <img src="assets/images/favicon.png" alt="Orthopedics Dept" class="author-avatar">
+                                        <span>Orthopedics</span>
+                                    </div>
+                                    <a href="prayag-hospital-noida-orthopedic-joint-replacement" class="btn-read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Blog Post: Cancer Treatment in Noida -->
+                        <article class="blog-post-card" data-category="health-wellness" data-date="2026-12-12" data-popularity="1620">
+                            <a href="cancer-treatment-noida-chemotherapy-surgery-radiation" class="blog-post-image">
+                                <img src="assets/images/blog/Cancer-Treatment-Chemotherapy,-Surgery-Radiation-Therapy.webp"
+                                    alt="Understanding Cancer Treatment: Chemotherapy, Surgery and Radiation Therapy - Prayag Hospital Noida" loading="lazy">
+                            </a>
+                            <div class="blog-post-content">
+                                <div class="blog-post-meta">
+                                    <span class="meta-item"><i class="far fa-calendar"></i> Dec 12, 2026</span>
+                                    <span class="meta-item"><i class="far fa-clock"></i> 11 min read</span>
+                                    <span class="meta-item"><i class="far fa-eye"></i> 1,620 views</span>
+                                </div>
+                                <h3 class="blog-post-title">
+                                    <a href="cancer-treatment-noida-chemotherapy-surgery-radiation">Understanding Cancer Treatment: Chemotherapy, Surgery &amp; Radiation Therapy</a>
+                                </h3>
+                                <p class="blog-post-excerpt">Learn how chemotherapy, surgery and radiation therapy treat cancer, when to see an oncologist and how to choose cancer treatment in Noida.</p>
+                                <div class="blog-post-footer">
+                                    <div class="author-info">
+                                        <img src="assets/images/favicon.png" alt="Oncology Dept" class="author-avatar">
+                                        <span>Oncology</span>
+                                    </div>
+                                    <a href="cancer-treatment-noida-chemotherapy-surgery-radiation" class="btn-read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </article>
+
                         <!-- Blog Post: Brain Specialist Hospital in Noida -->
                         <article class="blog-post-card" data-category="health-wellness" data-date="2026-11-28" data-popularity="1610">
                             <a href="brain-specialist-neurology-hospital-noida" class="blog-post-image">
@@ -524,6 +602,27 @@
                         <div class="sidebar-widget">
                             <h3 class="widget-title">Featured Articles</h3>
                             <div class="popular-posts-list">
+                                <a href="best-gynaecologist-in-noida" class="popular-post-item">
+                                    <img src="assets/images/blog/Gynaecologist-for-Pregnancy-Women%E2%80%99s-Healthcare.webp" alt="Best Gynaecologist in Noida">
+                                    <div class="popular-post-content">
+                                        <h4>Choosing the Right Gynaecologist for Pregnancy &amp; Women&rsquo;s Healthcare</h4>
+                                        <span class="popular-post-date"><i class="far fa-calendar"></i> Dec 12, 2026</span>
+                                    </div>
+                                </a>
+                                <a href="prayag-hospital-noida-orthopedic-joint-replacement" class="popular-post-item">
+                                    <img src="assets/images/blog/Orthopedic-Care-Joint-Replacement-at-Prayag-Hospital,-Noida.webp" alt="Orthopedic Care and Joint Replacement in Noida">
+                                    <div class="popular-post-content">
+                                        <h4>Orthopedic Care &amp; Joint Replacement: When to See a Specialist</h4>
+                                        <span class="popular-post-date"><i class="far fa-calendar"></i> Dec 12, 2026</span>
+                                    </div>
+                                </a>
+                                <a href="cancer-treatment-noida-chemotherapy-surgery-radiation" class="popular-post-item">
+                                    <img src="assets/images/blog/Cancer-Treatment-Chemotherapy,-Surgery-Radiation-Therapy.webp" alt="Cancer Treatment in Noida">
+                                    <div class="popular-post-content">
+                                        <h4>Cancer Treatment: Chemotherapy, Surgery &amp; Radiation Therapy</h4>
+                                        <span class="popular-post-date"><i class="far fa-calendar"></i> Dec 12, 2026</span>
+                                    </div>
+                                </a>
                                 <a href="brain-specialist-neurology-hospital-noida" class="popular-post-item">
                                     <img src="assets/images/blog/Brain-Specialist-Hospital-1.webp" alt="Brain Specialist Hospital in Noida">
                                     <div class="popular-post-content">
