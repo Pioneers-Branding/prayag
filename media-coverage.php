@@ -2,6 +2,14 @@
 // Mock Press Data
 $press_releases = [
     [
+        'title' => 'Beyond AQI: Why India\'s Air Pollution Conversation Must Also Move Indoors',
+        'date' => '2026-12-16',
+        'excerpt' => 'NDTV features Dr. Ajay Garg, Consultant in Respiratory Medicine at Prayag Hospitals, explaining why staying indoors does not automatically protect against air pollution and how indoor pollutants combine with outdoor PM2.5.',
+        'image' => 'https://c.ndtvimg.com/2026-12/j54p6flnt_indoor-air-pollution_625x300_16_December_26.png',
+        'source' => 'NDTV',
+        'link' => 'https://www.ndtv.com/health/living-healthy/beyond-aqi-why-indias-air-pollution-conversation-must-also-move-indoors-12471203'
+    ],
+    [
         'title' => 'Air Purifiers, N95 Masks, Steam: What Actually Protects Your Lungs, And What\'s a Myth',
         'date' => '2026-11-28',
         'excerpt' => 'ETV Bharat features Dr. Ajay Garg, Respiratory Medicine Specialist at Prayag Hospitals, explaining what really protects the lungs from air pollution, from HEPA air purifiers and well-fitted N95 masks to the limits of steam and home remedies.',
