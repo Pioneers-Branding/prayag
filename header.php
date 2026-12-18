@@ -341,6 +341,7 @@
                     <ul class="collapse mobile-submenu" id="mobilePatientGuide">
                         <li><a href="admission-guide">Admission Guide</a></li>
                         <li><a href="tpa-insurance">TPA & Insurance</a></li>
+                        <li><a href="govt-panel">Govt Panels</a></li>
                         <li><a href="visiting-hours">Visiting Hours</a></li>
                     </ul>
                 </li>
