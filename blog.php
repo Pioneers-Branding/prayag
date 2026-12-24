@@ -83,6 +83,85 @@
 
                     <!-- Blog Posts Grid -->
                     <div class="blog-posts-grid" id="blogPostsGrid">
+                        <?php if (time() >= strtotime('2026-12-30 00:00:00 Asia/Kolkata')): /* scheduled post */ ?>
+                        <!-- Blog Post: Best Urology Doctor in Noida -->
+                        <article class="blog-post-card" data-category="health-wellness" data-date="2026-12-30" data-popularity="0">
+                            <a href="how-to-choose-best-urology-doctor-in-noida" class="blog-post-image">
+                                <img src="assets/images/blog/best-urology-doctor-in-noida.webp"
+                                    alt="Urology doctor in Noida with a kidney model - Prayag Hospital" loading="lazy">
+                            </a>
+                            <div class="blog-post-content">
+                                <div class="blog-post-meta">
+                                    <span class="meta-item"><i class="far fa-calendar"></i> Dec 30, 2026</span>
+                                    <span class="meta-item"><i class="far fa-clock"></i> 10 min read</span>
+                                </div>
+                                <h3 class="blog-post-title">
+                                    <a href="how-to-choose-best-urology-doctor-in-noida">Finding the Best Urology Doctor in Noida: A Comprehensive Guide to Urological Care and Kidney Stone Treatment</a>
+                                </h3>
+                                <p class="blog-post-excerpt">Learn how to choose the best urology doctor in Noida, explore kidney stone treatment in Noida, urinary disorders and essential hospital facilities.</p>
+                                <div class="blog-post-footer">
+                                    <div class="author-info">
+                                        <img src="assets/images/favicon.png" alt="Prayag Hospital" class="author-avatar">
+                                        <span>Urology</span>
+                                    </div>
+                                    <a href="how-to-choose-best-urology-doctor-in-noida" class="btn-read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </article>
+                        <?php endif; ?>
+
+                        <?php if (time() >= strtotime('2026-12-27 00:00:00 Asia/Kolkata')): /* scheduled post */ ?>
+                        <!-- Blog Post: Vascular Surgery Specialists in Noida -->
+                        <article class="blog-post-card" data-category="health-wellness" data-date="2026-12-27" data-popularity="0">
+                            <a href="when-to-consult-vascular-surgery-specialists-in-noida" class="blog-post-image">
+                                <img src="assets/images/blog/vascular-surgery-specialists-in-noida.webp"
+                                    alt="Vascular surgery specialists in Noida - Prayag Hospital" loading="lazy">
+                            </a>
+                            <div class="blog-post-content">
+                                <div class="blog-post-meta">
+                                    <span class="meta-item"><i class="far fa-calendar"></i> Dec 27, 2026</span>
+                                    <span class="meta-item"><i class="far fa-clock"></i> 10 min read</span>
+                                </div>
+                                <h3 class="blog-post-title">
+                                    <a href="when-to-consult-vascular-surgery-specialists-in-noida">From Leg Pain to Poor Circulation: When to Consult Vascular Surgery Specialists in Noida</a>
+                                </h3>
+                                <p class="blog-post-excerpt">Learn when to consult vascular surgery specialists in Noida for leg pain, poor circulation, varicose veins, vascular disorders and treatment options.</p>
+                                <div class="blog-post-footer">
+                                    <div class="author-info">
+                                        <img src="assets/images/favicon.png" alt="Prayag Hospital" class="author-avatar">
+                                        <span>Vascular Surgery</span>
+                                    </div>
+                                    <a href="when-to-consult-vascular-surgery-specialists-in-noida" class="btn-read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </article>
+                        <?php endif; ?>
+
+                        <!-- Blog Post: When to See a Plastic Surgeon in Noida -->
+                        <article class="blog-post-card" data-category="health-wellness" data-date="2026-12-24" data-popularity="0">
+                            <a href="when-to-see-a-plastic-surgeon-in-noida" class="blog-post-image">
+                                <img src="assets/images/blog/plastic-surgeon-in-noida.webp"
+                                    alt="Plastic surgeon in Noida - surgical team at Prayag Hospital" loading="lazy">
+                            </a>
+                            <div class="blog-post-content">
+                                <div class="blog-post-meta">
+                                    <span class="meta-item"><i class="far fa-calendar"></i> Dec 24, 2026</span>
+                                    <span class="meta-item"><i class="far fa-clock"></i> 7 min read</span>
+                                </div>
+                                <h3 class="blog-post-title">
+                                    <a href="when-to-see-a-plastic-surgeon-in-noida">Plastic Surgery Is More Than Looks: When Should You See a Plastic Surgeon in Noida?</a>
+                                </h3>
+                                <p class="blog-post-excerpt">Learn when to see a plastic surgeon in Noida, explore cosmetic and reconstructive surgery, risks, recovery and how to choose the right hospital.</p>
+                                <div class="blog-post-footer">
+                                    <div class="author-info">
+                                        <img src="assets/images/favicon.png" alt="Prayag Hospital" class="author-avatar">
+                                        <span>Plastic Surgery</span>
+                                    </div>
+                                    <a href="when-to-see-a-plastic-surgeon-in-noida" class="btn-read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </article>
+
                         <!-- Blog Post: Best Gynaecologist in Noida -->
                         <article class="blog-post-card" data-category="womens-health" data-date="2026-12-12" data-popularity="1640">
                             <a href="best-gynaecologist-in-noida" class="blog-post-image">
@@ -602,6 +681,31 @@
                         <div class="sidebar-widget">
                             <h3 class="widget-title">Featured Articles</h3>
                             <div class="popular-posts-list">
+                                <?php if (time() >= strtotime('2026-12-30 00:00:00 Asia/Kolkata')): /* scheduled post */ ?>
+                                <a href="how-to-choose-best-urology-doctor-in-noida" class="popular-post-item">
+                                    <img src="assets/images/blog/best-urology-doctor-in-noida.webp" alt="Best Urology Doctor in Noida">
+                                    <div class="popular-post-content">
+                                        <h4>Finding the Best Urology Doctor in Noida: Kidney Stone Care Guide</h4>
+                                        <span class="popular-post-date"><i class="far fa-calendar"></i> Dec 30, 2026</span>
+                                    </div>
+                                </a>
+                                <?php endif; ?>
+                                <?php if (time() >= strtotime('2026-12-27 00:00:00 Asia/Kolkata')): /* scheduled post */ ?>
+                                <a href="when-to-consult-vascular-surgery-specialists-in-noida" class="popular-post-item">
+                                    <img src="assets/images/blog/vascular-surgery-specialists-in-noida.webp" alt="Vascular Surgery Specialists in Noida">
+                                    <div class="popular-post-content">
+                                        <h4>From Leg Pain to Poor Circulation: When to See a Vascular Specialist</h4>
+                                        <span class="popular-post-date"><i class="far fa-calendar"></i> Dec 27, 2026</span>
+                                    </div>
+                                </a>
+                                <?php endif; ?>
+                                <a href="when-to-see-a-plastic-surgeon-in-noida" class="popular-post-item">
+                                    <img src="assets/images/blog/plastic-surgeon-in-noida.webp" alt="Plastic Surgeon in Noida">
+                                    <div class="popular-post-content">
+                                        <h4>Plastic Surgery Is More Than Looks: When to See a Plastic Surgeon</h4>
+                                        <span class="popular-post-date"><i class="far fa-calendar"></i> Dec 24, 2026</span>
+                                    </div>
+                                </a>
                                 <a href="best-gynaecologist-in-noida" class="popular-post-item">
                                     <img src="assets/images/blog/Gynaecologist-for-Pregnancy-Women%E2%80%99s-Healthcare.webp" alt="Best Gynaecologist in Noida">
                                     <div class="popular-post-content">
@@ -751,7 +855,7 @@
                                 <li>
                                     <a href="#" class="sidebar-category-link" data-category="health-wellness">
                                         <span><i class="fas fa-heartbeat"></i> Health &amp; Wellness</span>
-                                        <span>4</span>
+                                        <span><?php echo 6 + (int) (time() >= strtotime('2026-12-27 00:00:00 Asia/Kolkata')) + (int) (time() >= strtotime('2026-12-30 00:00:00 Asia/Kolkata')); ?></span>
                                     </a>
                                 </li>
                                 <li>

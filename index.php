@@ -1073,56 +1073,44 @@
                 </div>
 
                 <div class="row">
-                    <!-- First Large Blog Card - col-md-4 -->
-                    <div class="col-lg-4 mb-4">
-                        <!-- Large Blog Card 1 -->
-                        <div class="blog-card-large">
-                            <div class="blog-image-large">
-                                <a href="best-gynaecologist-in-noida">
-                                    <img loading="lazy" decoding="async"
-                                        src="assets/images/blog/Gynaecologist-for-Pregnancy-Women%E2%80%99s-Healthcare.webp"
-                                        alt="Best Gynaecologist in Noida">
-                                </a>
-                            </div>
-                            <div class="blog-content-large">
-                                <h3 class="blog-title-large">
-                                    <a href="best-gynaecologist-in-noida"
-                                        style="color:inherit; text-decoration:none;">
-                                        Choosing the Right Gynaecologist for Pregnancy &amp; Women&rsquo;s Healthcare
-                                    </a>
-                                </h3>
-                                <div class="blog-meta">
-                                    <span class="blog-date">Dec 12, 2026</span>
-                                    <a href="best-gynaecologist-in-noida" class="blog-read-more">
-                                        Read More
-                                        <i class="fas fa-arrow-right"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                    <?php
+                    // Newest first; the section shows the first five that are already published.
+                    // A post with a future date stays hidden until 12:00 AM India time on that date.
+                    $latest_posts = [
+                        ['slug' => 'how-to-choose-best-urology-doctor-in-noida', 'image' => 'assets/images/blog/best-urology-doctor-in-noida.webp', 'alt' => 'Best Urology Doctor in Noida', 'title' => 'Finding the Best Urology Doctor in Noida: A Comprehensive Guide to Urological Care and Kidney Stone Treatment', 'date' => 'Dec 30, 2026'],
+                        ['slug' => 'when-to-consult-vascular-surgery-specialists-in-noida', 'image' => 'assets/images/blog/vascular-surgery-specialists-in-noida.webp', 'alt' => 'Vascular Surgery Specialists in Noida', 'title' => 'From Leg Pain to Poor Circulation: When to Consult Vascular Surgery Specialists in Noida', 'date' => 'Dec 27, 2026'],
+                        ['slug' => 'when-to-see-a-plastic-surgeon-in-noida', 'image' => 'assets/images/blog/plastic-surgeon-in-noida.webp', 'alt' => 'Plastic Surgeon in Noida', 'title' => 'Plastic Surgery Is More Than Looks: When Should You See a Plastic Surgeon in Noida?', 'date' => 'Dec 24, 2026'],
+                        ['slug' => 'best-gynaecologist-in-noida', 'image' => 'assets/images/blog/Gynaecologist-for-Pregnancy-Women%E2%80%99s-Healthcare.webp', 'alt' => 'Best Gynaecologist in Noida', 'title' => 'Choosing the Right Gynaecologist for Pregnancy &amp; Women&rsquo;s Healthcare', 'date' => 'Dec 12, 2026'],
+                        ['slug' => 'prayag-hospital-noida-orthopedic-joint-replacement', 'image' => 'assets/images/blog/Orthopedic-Care-Joint-Replacement-at-Prayag-Hospital,-Noida.webp', 'alt' => 'Orthopedic Care and Joint Replacement in Noida', 'title' => 'Orthopedic Care &amp; Joint Replacement: When to See a Specialist', 'date' => 'Dec 12, 2026'],
+                        ['slug' => 'cancer-treatment-noida-chemotherapy-surgery-radiation', 'image' => 'assets/images/blog/Cancer-Treatment-Chemotherapy,-Surgery-Radiation-Therapy.webp', 'alt' => 'Cancer Treatment in Noida', 'title' => 'Cancer Treatment: Chemotherapy, Surgery &amp; Radiation', 'date' => 'Dec 12, 2026'],
+                        ['slug' => 'brain-specialist-neurology-hospital-noida', 'image' => 'assets/images/blog/Brain-Specialist-Hospital-1.webp', 'alt' => 'Brain Specialist Hospital in Noida', 'title' => 'Neurologist or Neurosurgeon: Who Should You Consult in Noida?', 'date' => 'Nov 28, 2026'],
+                    ];
+                    $latest_posts = array_slice(array_values(array_filter($latest_posts, function ($post) {
+                        return time() >= strtotime($post['date'] . ' 00:00:00 Asia/Kolkata');
+                    })), 0, 5);
+                    ?>
 
-                    <!-- Second Large Blog Card - col-md-4 -->
+                    <!-- Two Large Blog Cards - col-md-4 each -->
+                    <?php foreach (array_slice($latest_posts, 0, 2) as $post): ?>
                     <div class="col-lg-4 mb-4">
-                        <!-- Large Blog Card 2 -->
                         <div class="blog-card-large">
                             <div class="blog-image-large">
-                                <a href="prayag-hospital-noida-orthopedic-joint-replacement">
+                                <a href="<?php echo $post['slug']; ?>">
                                     <img loading="lazy" decoding="async"
-                                        src="assets/images/blog/Orthopedic-Care-Joint-Replacement-at-Prayag-Hospital,-Noida.webp"
-                                        alt="Orthopedic Care and Joint Replacement in Noida">
+                                        src="<?php echo $post['image']; ?>"
+                                        alt="<?php echo $post['alt']; ?>">
                                 </a>
                             </div>
                             <div class="blog-content-large">
                                 <h3 class="blog-title-large">
-                                    <a href="prayag-hospital-noida-orthopedic-joint-replacement"
+                                    <a href="<?php echo $post['slug']; ?>"
                                         style="color:inherit; text-decoration:none;">
-                                        Orthopedic Care &amp; Joint Replacement at Prayag Hospital, Noida: When Do You Need a Specialist?
+                                        <?php echo $post['title']; ?>
                                     </a>
                                 </h3>
                                 <div class="blog-meta">
-                                    <span class="blog-date">Dec 12, 2026</span>
-                                    <a href="prayag-hospital-noida-orthopedic-joint-replacement" class="blog-read-more">
+                                    <span class="blog-date"><?php echo $post['date']; ?></span>
+                                    <a href="<?php echo $post['slug']; ?>" class="blog-read-more">
                                         Read More
                                         <i class="fas fa-arrow-right"></i>
                                     </a>
@@ -1130,30 +1118,31 @@
                             </div>
                         </div>
                     </div>
+                    <?php endforeach; ?>
 
                     <!-- Three Compact Blog Cards - col-md-4 -->
                     <div class="col-lg-4 mb-4">
                         <div class="blog-right">
-                            <!-- Compact Blog Card 1 -->
+                            <?php foreach (array_slice($latest_posts, 2, 3) as $post): ?>
                             <div class="blog-card-compact">
                                 <div class="blog-compact-wrapper">
                                     <div class="blog-image-compact">
-                                        <a href="cancer-treatment-noida-chemotherapy-surgery-radiation">
+                                        <a href="<?php echo $post['slug']; ?>">
                                             <img loading="lazy" decoding="async"
-                                                src="assets/images/blog/Cancer-Treatment-Chemotherapy,-Surgery-Radiation-Therapy.webp"
-                                                alt="Cancer Treatment in Noida">
+                                                src="<?php echo $post['image']; ?>"
+                                                alt="<?php echo $post['alt']; ?>">
                                         </a>
                                     </div>
                                     <div class="blog-content-compact">
                                         <h4 class="blog-title-compact">
-                                            <a href="cancer-treatment-noida-chemotherapy-surgery-radiation"
+                                            <a href="<?php echo $post['slug']; ?>"
                                                 style="color:inherit; text-decoration:none;">
-                                                Cancer Treatment: Chemotherapy, Surgery &amp; Radiation
+                                                <?php echo $post['title']; ?>
                                             </a>
                                         </h4>
                                         <div class="blog-meta-compact">
-                                            <span class="blog-date-compact">Dec 12, 2026</span>
-                                            <a href="cancer-treatment-noida-chemotherapy-surgery-radiation" class="blog-read-more-compact">
+                                            <span class="blog-date-compact"><?php echo $post['date']; ?></span>
+                                            <a href="<?php echo $post['slug']; ?>" class="blog-read-more-compact">
                                                 Read More
                                                 <i class="fas fa-arrow-right"></i>
                                             </a>
@@ -1161,62 +1150,7 @@
                                     </div>
                                 </div>
                             </div>
-
-                            <!-- Compact Blog Card 2 -->
-                            <div class="blog-card-compact">
-                                <div class="blog-compact-wrapper">
-                                    <div class="blog-image-compact">
-                                        <a href="brain-specialist-neurology-hospital-noida">
-                                            <img loading="lazy" decoding="async"
-                                                src="assets/images/blog/Brain-Specialist-Hospital-1.webp"
-                                                alt="Brain Specialist Hospital in Noida">
-                                        </a>
-                                    </div>
-                                    <div class="blog-content-compact">
-                                        <h4 class="blog-title-compact">
-                                            <a href="brain-specialist-neurology-hospital-noida"
-                                                style="color:inherit; text-decoration:none;">
-                                                Neurologist or Neurosurgeon: Who Should You Consult in Noida?
-                                            </a>
-                                        </h4>
-                                        <div class="blog-meta-compact">
-                                            <span class="blog-date-compact">Nov 28, 2026</span>
-                                            <a href="brain-specialist-neurology-hospital-noida" class="blog-read-more-compact">
-                                                Read More
-                                                <i class="fas fa-arrow-right"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Compact Blog Card 3 -->
-                            <div class="blog-card-compact">
-                                <div class="blog-compact-wrapper">
-                                    <div class="blog-image-compact">
-                                        <a href="general-anesthesia-services-noida">
-                                            <img loading="lazy" decoding="async"
-                                                src="assets/images/blog/Anesthesiology-Services-at-Prayag-Hospital-1.webp"
-                                                alt="General Anesthesia Services in Noida">
-                                        </a>
-                                    </div>
-                                    <div class="blog-content-compact">
-                                        <h4 class="blog-title-compact">
-                                            <a href="general-anesthesia-services-noida"
-                                                style="color:inherit; text-decoration:none;">
-                                                General Anesthesia Services in Noida: Anesthesiology Guide
-                                            </a>
-                                        </h4>
-                                        <div class="blog-meta-compact">
-                                            <span class="blog-date-compact">Nov 28, 2026</span>
-                                            <a href="general-anesthesia-services-noida" class="blog-read-more-compact">
-                                                Read More
-                                                <i class="fas fa-arrow-right"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
+                            <?php endforeach; ?>
                         </div>
                     </div>
                 </div>
