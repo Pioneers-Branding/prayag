@@ -8,7 +8,7 @@
                     <h3 class="trust-heading">World-Class Healthcare, Right Here.</h3>
                     <p class="trust-subtext">Partnering with you for a healthier tomorrow. We are committed to
                         delivering excellence in medical care through our team of highly skilled doctors and advanced
-                        technology, ensuring safety and comfort at every step.</p>
+                        technology, ensuring safety and comfort at every step.<?php if (!empty($footer_cta_extra)) { echo ' ' . $footer_cta_extra; } ?></p>
                 </div>
             </div>
 
@@ -59,7 +59,7 @@
                     <ul class="footer-links">
                         <li><a href="cardiac-care">Cardiac Sciences</a></li>
                         <li><a href="neuroscience">Neurosciences</a></li>
-                        <li><a href="orthopedics">Orthopedics</a></li>
+                        <li><a href="orthopaedics">Orthopedics</a></li>
                         <li><a href="obstetrics-gynecology">Mother & Child Care</a></li>
                         <li><a href="gastroenterology">Gastroenterology</a></li>
                         <li><a href="nephrology-dialysis">Renal Sciences</a></li>

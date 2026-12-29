@@ -11,6 +11,14 @@ RewriteEngine on
 RewriteCond %{HTTPS} off
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
+# Slug change: /orthopedics (and .php) -> /orthopaedics
+RewriteRule ^orthopedics(\.php)?/?$ /orthopaedics [R=301,L,NC]
+
+# SEO canonical redirects (old "Redirect 301" lines are ignored by OpenLiteSpeed, so use RewriteRule)
+RewriteRule ^urology-urodynamics(\.php)?/?$ /urology [R=301,L,NC]
+RewriteRule ^laparoscopic-surgery(\.php)?/?$ /general-surgery [R=301,L,NC]
+RewriteRule ^dr-shruti-suman(\.php)?/?$ /internal-medicine [R=301,L,NC]
+
 # Lowercase URLs: page addresses with capital letters (e.g. /About-Us) go to case-redirect.php,
 # which 301s to the lowercase page if it exists. Real files (images, CSS, JS) are untouched.
 RewriteCond %{REQUEST_URI} [A-Z]
@@ -28,11 +36,3 @@ RewriteCond %{ENV:REDIRECT_STATUS} ^$
 RewriteCond %{REQUEST_METHOD} !POST
 RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s([^.]+)\.php [NC]
 RewriteRule ^ %1 [R=302,L,NE]
-
-# SEO Canonical Redirects
-Redirect 301 /urology-urodynamics.php /urology.php
-Redirect 301 /urology-urodynamics /urology
-Redirect 301 /laparoscopic-surgery.php /general-surgery.php
-Redirect 301 /laparoscopic-surgery /general-surgery
-Redirect 301 /dr-shruti-suman.php /internal-medicine.php
-Redirect 301 /dr-shruti-suman /internal-medicine

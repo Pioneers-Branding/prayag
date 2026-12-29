@@ -133,7 +133,7 @@
                         </div>
 
                         <div class="service-card" data-category="excellence" data-name="Orthopedics">
-                            <a href="orthopedics" class="service-card-link">
+                            <a href="orthopaedics" class="service-card-link">
                                 <div class="service-icon">
                                     <i class="fas fa-bone"></i>
                                 </div>

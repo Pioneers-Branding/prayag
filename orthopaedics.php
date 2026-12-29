@@ -5,8 +5,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Best Orthopedic Hospital Noida | Joint Replacement | Prayag</title>
-    <meta name="description" content="Consult an experienced orthopedic doctor in Noida at Prayag Hospital, Sector 41. Robot-assisted joint replacement in Noida, arthroscopy & 24x7 trauma care.">
+    <title>Orthopaedics Doctor & Joint Replacement in Noida | Prayag</title>
+    <meta name="description" content="Consult an experienced orthopaedic doctor in Noida at Prayag Hospital, Sector 41. Robot-assisted joint replacement in Noida, arthroscopy & 24x7 trauma care.">
     <meta name="keywords" content="orthopaedic hospital in noida, joint replacement noida, orthopaedic doctor noida, knee replacement noida">
 
     <?php include 'header-links.php'; ?>
@@ -38,7 +38,7 @@
                             <a href="#">Departments</a>
                         </li>
                         <li class="breadcrumb-item active" aria-current="page">
-                            Orthopedics
+                            Orthopaedics
                         </li>
                     </ol>
                 </nav>
@@ -176,9 +176,9 @@
     <section class="overview-section" id="overview">
         <div class="container">
             <div class="overview-content">
-                <h2 class="overview-heading">Comprehensive Orthopedic Care at Prayag Hospital</h2>
+                <h2 class="overview-heading">Comprehensive Orthopaedic Care at Prayag Hospital, Noida</h2>
                 <p class="overview-text">
-                    The Institute of Orthopedics & Joint Replacement at Prayag Hospital is dedicated to providing state-of-the-art 
+                    The Institute of Orthopedics & Joint Replacement at Prayag Hospital, Sector 41, Noida, is dedicated to providing state-of-the-art 
                     treatment for all musculoskeletal problems. Our team of highly experienced orthopedic surgeons specializes in 
                     handling complex trauma cases, joint replacements, sports injuries, and spine surgeries.
                 </p>
@@ -203,7 +203,7 @@
                 <div class="overview-highlight">
                     <i class="fas fa-bone"></i>
                     <h4>Joint Replacement</h4>
-                    <p>Specialized center for primary and revision Total Knee & Hip Replacement surgeries</p>
+                    <p>Specialized center for primary and revision Total Knee & Hip Replacement surgeries in Noida</p>
                 </div>
                 <div class="overview-highlight">
                     <i class="fas fa-first-aid"></i>
@@ -223,7 +223,7 @@
     <section class="conditions-section" id="conditions">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Conditions We Treat</h2>
+                <h2 class="section-title">Orthopaedic Conditions We Treat</h2>
                 <p class="section-subtitle">
                     We provide specialized care for a wide range of bone, joint, and muscle conditions.
                 </p>
@@ -323,7 +323,7 @@
             <div class="section-header">
                 <h2 class="section-title">Types of Treatments</h2>
                 <p class="section-subtitle">
-                    Advanced surgical and non-surgical solutions for restore movement and relieve pain.
+                    Advanced surgical and non-surgical solutions to restore movement and relieve pain, from physiotherapy to joint replacement in Noida.
                 </p>
             </div>
 
@@ -383,7 +383,7 @@
     <section class="why-choose-section" id="why-choose-us">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Why Choose Prayag for Orthopedics?</h2>
+                <h2 class="section-title">Why Choose Prayag for Orthopaedics in Noida?</h2>
                 <p class="section-subtitle">
                     We deliver excellence in bone and joint care with a focus on quick recovery and long-term joint health.
                 </p>
@@ -464,7 +464,7 @@
     <section class="doctors-section" id="doctors">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Our Orthopedic Experts</h2>
+                <h2 class="section-title">Our Orthopaedic Doctors in Noida</h2>
                 <p class="section-subtitle">
                     Meet our team of leading orthopedic surgeons dedicated to restoring your movement.
                 </p>
@@ -632,12 +632,45 @@
                                 </div>
                             </div>
                         </div>
+
+                        <!-- FAQ 8 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqHeading8">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faqCollapse8" aria-expanded="false" aria-controls="faqCollapse8">
+                                    How do I choose the best orthopedic in Noida for my condition?
+                                </button>
+                            </h2>
+                            <div id="faqCollapse8" class="accordion-collapse collapse" aria-labelledby="faqHeading8"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    The right doctor depends on your problem. Check the doctor’s qualifications and medical council registration, and ask how often they treat your condition or perform the surgery you need. It also helps to ask about non-surgical options, the risks involved, and who will manage your physiotherapy afterwards.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 9 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqHeading9">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faqCollapse9" aria-expanded="false" aria-controls="faqCollapse9">
+                                    Do you offer joint replacement in Noida?
+                                </button>
+                            </h2>
+                            <div id="faqCollapse9" class="accordion-collapse collapse" aria-labelledby="faqHeading9"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes. Prayag Hospital offers primary and revision total knee and hip replacement. The hospital is at J-206/A-1, Sector 41, near Noida City Centre Metro Station. To book a consultation, call <a href="tel:01204021900">0120-4021900</a>.
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
+    <?php $footer_cta_extra = 'To see an orthopedic doctor in Noida, <a href="book-appointment">book an appointment</a> at our Sector 41 hospital.'; ?>
     <?php include 'footer.php'; ?>
     <?php include 'footer-links.php'; ?>
 

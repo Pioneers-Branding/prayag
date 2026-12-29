@@ -96,7 +96,7 @@
                                                 </a>
                                             </li>
                                             <li>
-                                                <a href="orthopedics" class="mega-menu-item">
+                                                <a href="orthopaedics" class="mega-menu-item">
                                                     <i class="fas fa-bone"></i>
                                                     <span>Orthopedics & Joint Replacement</span>
                                                 </a>
@@ -288,7 +288,7 @@
                         <ul class="mobile-submenu">
                             <li><a href="cardiac-care">Cardiac Sciences</a></li>
                             <li><a href="neuroscience">Neurosciences</a></li>
-                            <li><a href="orthopedics">Orthopedics & Joint Replacement</a></li>
+                            <li><a href="orthopaedics">Orthopedics & Joint Replacement</a></li>
                             <li><a href="obstetrics-gynecology">Mother & Child Care</a></li>
                             <li><a href="gastroenterology">Gastroenterology & Hepatology</a></li>
                             <li><a href="nephrology-dialysis">Renal Sciences (Kidney Care)</a></li>

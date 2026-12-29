@@ -1597,7 +1597,7 @@
                                             assessment</strong>, not immediate treatment without evaluation</span></li>
                                 <li class="d-flex align-items-start gap-2 mb-2"><i
                                         class="fas fa-check-circle text-success mt-1"></i><span><strong>Access to doctors
-                                            and diagnostics</strong>, such as <a href="orthopedics">orthopaedics</a>, <a
+                                            and diagnostics</strong>, such as <a href="orthopaedics">orthopaedics</a>, <a
                                             href="neuroscience">neurology</a>, and <a href="radiology">imaging</a>, when
                                         needed</span></li>
                                 <li class="d-flex align-items-start gap-2 mb-2"><i
@@ -1853,7 +1853,7 @@
                                     </a>
                                 </li>
                                 <li>
-                                    <a href="orthopedics">
+                                    <a href="orthopaedics">
                                         <span>Orthopaedics</span>
                                         <i class="fas fa-chevron-right"></i>
                                     </a>

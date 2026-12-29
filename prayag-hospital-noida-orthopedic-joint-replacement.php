@@ -40,7 +40,7 @@
           "author": {
             "@type": "MedicalOrganization",
             "name": "Department of Orthopedics & Joint Replacement, Prayag Hospital",
-            "url": "https://www.prayaghospital.in/orthopedics"
+            "url": "https://www.prayaghospital.in/orthopaedics"
           },
           "publisher": {
             "@type": "Hospital",
@@ -1198,7 +1198,7 @@
                             </p>
                             <p>
                                 But joint pain that hangs around is rarely something to ignore. Whether you are looking
-                                for the <a href="orthopedics"><strong>best orthopedic in Noida</strong></a> for an old
+                                for the <a href="orthopaedics"><strong>best orthopedic in Noida</strong></a> for an old
                                 injury, or a reliable hospital in Noida for a parent's worsening knees, knowing when to
                                 see a specialist can change the outcome. Problems caught early can often be managed
                                 without surgery. Problems left alone for years leave fewer options. This guide explains
@@ -1367,7 +1367,7 @@
                             <p>
                                 Prayag Hospital is a multispecialty hospital in Noida, located at J-206/A-1, Sector 41,
                                 near the Noida City Centre Metro Station, so patients from Noida, Greater Noida and the
-                                wider Delhi NCR can reach it easily. <a href="orthopedics">Orthopedics &amp; Joint
+                                wider Delhi NCR can reach it easily. <a href="orthopaedics">Orthopedics &amp; Joint
                                     Replacement</a> is one of the hospital's Centres of Excellence, and its emergency
                                 department runs 24x7.
                             </p>
@@ -1568,7 +1568,7 @@
                             </h3>
                             <ul class="services-quick-list">
                                 <li>
-                                    <a href="orthopedics">
+                                    <a href="orthopaedics">
                                         <span>Orthopedics &amp; Joint Replacement</span>
                                         <i class="fas fa-chevron-right"></i>
                                     </a>

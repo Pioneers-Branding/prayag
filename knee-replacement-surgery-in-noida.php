@@ -1550,7 +1550,7 @@
                                     </a>
                                 </li>
                                 <li>
-                                    <a href="orthopedics">
+                                    <a href="orthopaedics">
                                         <span>Orthopaedics &amp; Joint Replacement</span>
                                         <i class="fas fa-chevron-right"></i>
                                     </a>

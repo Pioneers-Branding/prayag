@@ -1752,7 +1752,7 @@
                                     </a>
                                 </li>
                                 <li>
-                                    <a href="orthopedics">
+                                    <a href="orthopaedics">
                                         <span>Orthopaedics</span>
                                         <i class="fas fa-chevron-right"></i>
                                     </a>

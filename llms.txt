@@ -30,7 +30,7 @@ For medical emergencies, patients should call the hospital directly or go to the
 
 - [Cardiac Sciences](https://www.prayaghospital.in/cardiac-care): Heart care, cardiology and cardiac procedures
 - [Neurosciences](https://www.prayaghospital.in/neuroscience): Neurology and neurosurgery for brain, spine and nerve conditions
-- [Orthopedics & Joint Replacement](https://www.prayaghospital.in/orthopedics): Bone, joint, trauma and joint replacement surgery
+- [Orthopedics & Joint Replacement](https://www.prayaghospital.in/orthopaedics): Bone, joint, trauma and joint replacement surgery
 - [Mother & Child Care](https://www.prayaghospital.in/obstetrics-gynecology): Obstetrics, gynaecology, pregnancy and delivery care
 - [Gastroenterology & Hepatology](https://www.prayaghospital.in/gastroenterology): Digestive system and liver care
 - [Renal Sciences (Kidney Care)](https://www.prayaghospital.in/nephrology-dialysis): Nephrology and dialysis

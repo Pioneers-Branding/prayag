@@ -259,7 +259,7 @@
                                 </a>
 
                                 <!-- Speciality Card 3 -->
-                                <a href="orthopedics" class="speciality-card">
+                                <a href="orthopaedics" class="speciality-card">
                                     <div class="speciality-icon">
                                         <i class="fas fa-bone"></i>
                                     </div>
