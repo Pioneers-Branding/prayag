@@ -52,11 +52,11 @@
                     <!-- Left Column: Text Content -->
                     <div class="col-lg-7 col-md-12">
                         <h1 class="hero-main-title">
-                            Oncology - Comprehensive Cancer Care in Noida
+                            Cancer Treatment in Noida at Prayag Hospital
                         </h1>
                         <p class="hero-subtitle" style="color:#000 !important">
-                            Bringing hope through advanced cancer treatment. We offer a holistic approach with Surgical, Medical, 
-                            and Radiation Oncology under one roof, guided by a compassionate team of experts.
+                            Looking for cancer treatment in Noida? At Prayag Hospital, a team of doctors discusses your case
+                            and plans your care with you.
                         </p>
 
                         <!-- CTA Buttons -->
@@ -179,15 +179,14 @@
     <section class="overview-section" id="overview">
         <div class="container">
             <div class="overview-content">
-                <h2 class="overview-heading">Leading the Fight Against Cancer</h2>
+                <h2 class="overview-heading">Oncology Treatment Planned Around You</h2>
                 <p class="overview-text">
-                    The Department of Oncology at Prayag Hospital provides world-class cancer treatment with a patient-centric approach. 
-                    We believe that every cancer case is unique, which is why our experts collaborate through a Tumor Board to design 
-                    personalized treatment plans for optimal outcomes.
+                    The right oncology treatment depends on the type of cancer, its stage and your general health. Our Tumor Board
+                    reviews each case and agrees on a plan.
                 </p>
                 <p class="overview-text">
-                    Our facility is equipped with state-of-the-art diagnostic and therapeutic technologies, including PET-CT for accurate staging 
-                    and advanced Linear Accelerators for precise radiation therapy.
+                    Cancer and radiation therapy are often mentioned together because radiation is one of the main ways to treat a tumor,
+                    along with surgery and medicines. Your doctor will explain whether you need it and where it would be given.
                 </p>
                 <p class="overview-text">
                     From robotic cancer surgeries to the latest immunotherapies, we ensure that our patients have access to advanced 
@@ -322,7 +321,7 @@
     <section class="treatment-section" id="types-of-treatment">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Our Services</h2>
+                <h2 class="section-title">Our Oncology Treatment Services</h2>
                 <p class="section-subtitle">
                     Comprehensive modalities for cancer management.
                 </p>
@@ -368,7 +367,7 @@
     <section class="why-choose-section" id="why-choose-us">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Why Choose Prayag for Cancer Care?</h2>
+                <h2 class="section-title">Why Choose Prayag for Cancer Treatment in Noida?</h2>
                 <p class="section-subtitle">
                     We stand with you at every step of your journey to recovery.
                 </p>
@@ -451,7 +450,7 @@
             <div class="section-header">
                 <h2 class="section-title">Our Oncologists</h2>
                 <p class="section-subtitle">
-                    Meet our team of cancer specialists.
+                    Meet our oncologist in Noida and book a consultation.
                 </p>
             </div>
 
@@ -598,6 +597,54 @@
                                 data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
                                     Side effects depend on the area being treated but may include fatigue, skin changes (redness or irritation), and appetite loss. Most side effects are temporary and subside after treatment ends.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 7 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqHeading7">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faqCollapse7" aria-expanded="false" aria-controls="faqCollapse7">
+                                    How much does cancer treatment in Noida cost?
+                                </button>
+                            </h2>
+                            <div id="faqCollapse7" class="accordion-collapse collapse" aria-labelledby="faqHeading7"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    The cost depends on the type of cancer, its stage and the treatment you need. Ask for a written estimate after your consultation.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 8 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqHeading8">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faqCollapse8" aria-expanded="false" aria-controls="faqCollapse8">
+                                    What does oncology treatment include?
+                                </button>
+                            </h2>
+                            <div id="faqCollapse8" class="accordion-collapse collapse" aria-labelledby="faqHeading8"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    It can include surgery, chemotherapy, targeted therapy, immunotherapy or radiation. Some patients need one of these, while others need a combination.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 9 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqHeading9">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faqCollapse9" aria-expanded="false" aria-controls="faqCollapse9">
+                                    What should I ask my doctor about cancer and radiation therapy?
+                                </button>
+                            </h2>
+                            <div id="faqCollapse9" class="accordion-collapse collapse" aria-labelledby="faqHeading9"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Ask why radiation is recommended, how many sessions you may need, where you will have them and what side effects to expect.
                                 </div>
                             </div>
                         </div>
