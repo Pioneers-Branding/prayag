@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pathology Lab & Blood Test in Noida | NABL | Prayag</title>
+    <meta name="description" content="Blood, urine and biopsy tests at the NABL lab of Prayag Hospital, Sector 41, Noida. See tests, fasting advice and report times.">
 
     <?php include 'header-links.php'; ?>
 

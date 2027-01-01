@@ -1226,7 +1226,7 @@ if (!(time() >= strtotime('2026-12-30 00:00:00 Asia/Kolkata'))) {
                         <div class="article-section">
                             <p class="article-intro">
                                 <span class="highlight-lead">A sharp pain in your side or many trips to the toilet can make you worry.</span>
-                                You may not know if you should wait or see someone. If you are looking for the <a href="urology-urodynamics"><strong>best urology doctor in Noida</strong></a>, choose one who listens to you and explains things in a clear way.
+                                You may not know if you should wait or see someone. If you are looking for the <a href="urology"><strong>best urology doctor in Noida</strong></a>, choose one who listens to you and explains things in a clear way.
                             </p>
                             <p>The encouraging news is that help is available. This guide explains common urine problems, warning signs, tests, and treatments. It will also help you get ready for your visit.</p>
                         </div>
@@ -1506,7 +1506,7 @@ if (!(time() >= strtotime('2026-12-30 00:00:00 Asia/Kolkata'))) {
                             </h3>
                             <ul class="services-quick-list">
                                 <li>
-                                    <a href="urology-urodynamics">
+                                    <a href="urology">
                                         <span>Urology &amp; Urodynamics</span>
                                         <i class="fas fa-chevron-right"></i>
                                     </a>

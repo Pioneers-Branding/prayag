@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ENT Department & Specialists in Noida | Cochlear Implant | Prayag Hospital</title>
+    <title>ENT Specialists in Noida | Prayag Hospital, Sector 41</title>
+    <meta name="description" content="Ear, nose and throat care at Prayag Hospital, Sector 41, Noida: hearing loss, sinus trouble, tonsils, voice problems and ENT surgery.">
 
     <?php include 'header-links.php'; ?>
 

@@ -5,7 +5,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Medical Gastroenterology | Prayag Hospital</title>
+    <title>Gastroenterologist in Noida | Prayag Hospital, Sector 41</title>
+    <meta name="description" content="Care for acidity, ulcers, IBS, liver and bowel problems without surgery at Prayag Hospital, Sector 41, Noida. See tests and doctors.">
 
     <?php include 'header-links.php'; ?>
 

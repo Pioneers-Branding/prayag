@@ -6,6 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nephrology & Dialysis Centre | Prayag Hospital</title>
+    <meta name="description" content="Dialysis and care for long-term kidney disease at Prayag Hospital, Sector 41, Noida. See services, doctors and common questions.">
 
     <?php include 'header-links.php'; ?>
 

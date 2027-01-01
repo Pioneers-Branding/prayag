@@ -5,7 +5,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Neuro-Electrophysiology Lab - EEG, EMG, NCV | Prayag Hospital</title>
+    <title>EEG, EMG &amp; NCV Test Lab in Noida | Prayag Hospital</title>
+    <meta name="description" content="EEG, EMG and nerve conduction tests at Prayag Hospital, Sector 41, Noida. See what each test checks and how to prepare.">
 
     <?php include 'header-links.php'; ?>
 

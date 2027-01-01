@@ -1,5 +1,5 @@
 <?php
-header("Location: about-us.php", true, 301);
+header("Location: /about-us", true, 301);
 exit();
 ?>
 <!DOCTYPE html>

@@ -352,7 +352,7 @@
                         <p class="treatment-card-description">
                             Minimally invasive removal of uterus (Hysterectomy), fibroids (Myomectomy), and ovarian cysts.
                         </p>
-                        <a href="laparoscopic-surgery" class="treatment-card-link">
+                        <a href="general-surgery" class="treatment-card-link">
                             Read More <i class="fas fa-arrow-right"></i>
                         </a>
                     </div>

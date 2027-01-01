@@ -29,7 +29,7 @@ if (!$doctor) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr. Pankaj Kumar – General Surgeon in Noida | Prayag Hospital</title>
+    <title>Dr. Pankaj Kumar – General Surgeon in Noida | Prayag</title>
     <meta name="description" content="Consult Dr. Pankaj Kumar, Consultant General Surgeon (MBBS, MS General Surgery) at Prayag Hospital, Noida with 30 years of experience. Book an appointment online or call 0120-4021900.">
     <meta name="keywords" content="general surgeon in noida, laparoscopic surgeon in noida, dr pankaj kumar">
 

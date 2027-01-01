@@ -179,19 +179,15 @@
     <section class="overview-section" id="overview">
         <div class="container">
             <div class="overview-content">
-                <h2 class="overview-heading">Leading Specialists in Kidney Health</h2>
+                <h2 class="overview-heading">Kidney Care and Dialysis</h2>
                 <p class="overview-text">
-                    The Department of Renal Sciences at Prayag Hospital is committed to providing world-class care for patients with 
-                    kidney diseases. We offer a comprehensive range of services including hemodialysis, peritoneal dialysis, and 
-                    management of acute and chronic kidney failure.
+                    <strong>Most people on haemodialysis come three times a week, for about 4 hours each time.</strong> A machine cleans the blood when the kidneys can no longer do it. Peritoneal dialysis is done at home, using the lining of the belly as the filter. Your nephrologist will help you choose. (Source: <a href="https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/hemodialysis" rel="noopener" target="_blank" style="color:#0f766e;text-decoration:underline;font-weight:600;">NIDDK</a>.)
                 </p>
                 <p class="overview-text">
-                    Our dialysis unit is one of the most advanced in the region, operating 24/7 with strict infection control protocols. 
-                    Our team of nephrologists works closely with urologists and dieticians to provide holistic care for renal issues.
+                    The dialysis unit at Prayag Hospital, Sector 41, Noida runs 24/7. Patients with hepatitis B or C are dialysed separately. The kidney team works with urologists and dieticians.
                 </p>
                 <p class="overview-text">
-                    We also specialize in preventive nephrology, helping patients with hypertension and diabetes manage their kidney 
-                    health effectively to delay or prevent the progression of renal failure.
+                    Not everyone with kidney disease needs dialysis. If you have diabetes or high blood pressure, regular kidney tests and good control of sugar and pressure can slow the damage. <strong>If you are on dialysis and miss a session, or feel breathless or very weak, call the unit or come to emergency the same day.</strong>
                 </p>
             </div>
 

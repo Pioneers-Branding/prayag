@@ -26,7 +26,7 @@ if (!$doctor) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr. Swati Thakur – Opthalmologist in Noida | Prayag Hospital</title>
+    <title>Dr. Swati Thakur – Ophthalmologist in Noida | Prayag</title>
     <meta name="description" content="Consult Dr. Swati Thakur, Opthalmologist at Prayag Hospital, Noida. Book an appointment online.">
     <meta name="keywords" content="opthalmologist in noida, eye surgeon noida">
 

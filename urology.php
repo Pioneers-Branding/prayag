@@ -6,6 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Urologist in Noida | Urology Department | Prayag</title>
+    <meta name="description" content="Care for kidney stones, prostate problems, urine leakage and bladder trouble at Prayag Hospital, Sector 41, Noida. Meet the urologist.">
 
     <?php include 'header-links.php'; ?>
 
@@ -178,13 +179,13 @@
             <div class="overview-content">
                 <h2 class="overview-heading">Expert Urological Solutions</h2>
                 <p class="overview-text">
-                    The Urology Department at Prayag Hospital offers comprehensive care for diseases of the male and female urinary tract and the male reproductive system. 
+                    <strong>See a urologist for kidney stones, blood in the urine, trouble passing urine, urine leakage, or an enlarged prostate.</strong> At Prayag Hospital, Sector 41, Noida, the urology team treats men, women and children. 
                 </p>
                 <p class="overview-text">
-                    We specialize in endoscopic and laser surgeries for kidney stones (RIRS, PCNL) and prostate enlargement (TURP, HoLEP). Our aim is to provide effective treatment with minimal discomfort and hospital stay.
+                    Kidney stones are treated with medicines, lithotripsy, RIRS or PCNL. An enlarged prostate is treated with medicines, TURP or laser surgery (HoLEP). Read our guides on <a href="kidney-stone-treatment-in-noida" style="color:#0f766e;text-decoration:underline;font-weight:600;">kidney stone treatment</a> and <a href="frequent-urination-at-night" style="color:#0f766e;text-decoration:underline;font-weight:600;">passing urine often at night</a>.
                 </p>
                 <p class="overview-text">
-                    Our team is also equipped to handle complex reconstructive urology, uro-oncology (cancers of kidney, bladder, prostate), and male infertility issues.
+                    The team also treats cancers of the kidney, bladder and prostate, narrowing of the urine passage and male infertility. <strong>If you cannot pass urine at all, or have a stone with fever, come to the emergency department at once.</strong>
                 </p>
             </div>
 
@@ -196,8 +197,8 @@
             <div class="overview-highlights">
                 <div class="overview-highlight">
                     <i class="fas fa-check-circle"></i>
-                    <h4>Painless</h4>
-                    <p>Advanced laser technology for painless removal of kidney stones.</p>
+                    <h4>Laser</h4>
+                    <p>Laser breaks up many kidney stones without an open cut.</p>
                 </div>
                 <div class="overview-highlight">
                     <i class="fas fa-check-circle"></i>
@@ -434,7 +435,7 @@
                 <?php include 'doctors-data.php'; ?>
                 <?php 
                 $nephro_doctors = array_filter($doctors, function($doctor) {
-                    return $doctor['specialty_code'] === 'nephrology';
+                    return $doctor['specialty_code'] === 'urology';
                 });
                 foreach ($nephro_doctors as $doctor): 
                 ?>
@@ -492,7 +493,7 @@
                             <div id="faqCollapse1" class="accordion-collapse collapse show"
                                 aria-labelledby="faqHeading1" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    Yes, laser surgery (RIRS/URS) is very safe and effective. It involves no cuts (is endoscopic), less bleeding, and a very quick recovery compared to open surgery.
+                                    Laser surgery (RIRS/URS) is a common treatment. The scope goes up the urine passage, so there is no cut, and recovery is quicker than after open surgery. Like any procedure it has risks, such as bleeding, infection or a stone piece left behind. Your urologist will explain yours.
                                 </div>
                             </div>
                         </div>

@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Emergency Hospital in Noida: 10 Warning Signs You Should Never Ignore | Prayag Hospital</title>
+    <title>10 Warning Signs That Need Emergency Care | Prayag Hospital</title>
     <meta name="description" content="Know the 10 warning signs that need an emergency hospital in Noida. Prayag Hospital, Sector 41, offers 24/7 emergency and accident care. Learn when to act fast.">
     <meta name="keywords" content="Emergency Hospital in Noida, 24/7 Emergency Hospital Noida, Emergency Care Noida, Emergency Department Noida, Hospital Near Sector 41 Noida, Accident & Emergency Care">
 

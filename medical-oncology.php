@@ -5,7 +5,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Medical Oncology & Chemotherapy | Prayag Hospital</title>
+    <title>Medical Oncology &amp; Chemotherapy in Noida | Prayag Hospital</title>
+    <meta name="description" content="Chemotherapy and other cancer medicines at Prayag Hospital, Sector 41, Noida. See what to expect, side effects and how to book a visit.">
 
     <?php include 'header-links.php'; ?>
 

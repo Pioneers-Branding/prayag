@@ -5,7 +5,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Neurosurgery & Spine Centre - Brain Tumor, Trauma | Prayag Hospital</title>
+    <title>Neurosurgery &amp; Spine Surgery in Noida | Prayag Hospital</title>
+    <meta name="description" content="Surgery for brain tumours, head injury, slipped disc and spine problems at Prayag Hospital, Sector 41, Noida. See services and doctors.">
 
     <?php include 'header-links.php'; ?>
 

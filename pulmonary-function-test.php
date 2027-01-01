@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pulmonary Function Test (PFT) - Lung Function Testing | Prayag Hospital</title>
+    <title>Pulmonary Function Test (PFT) in Noida | Prayag Hospital</title>
+    <meta name="description" content="A PFT shows how well your lungs work. See why it is done, what to avoid before the test and how to book one in Sector 41, Noida.">
 
     <?php include 'header-links.php'; ?>
 

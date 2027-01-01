@@ -472,11 +472,10 @@
                     return $is_diet_code || $is_support_diet;
                 });
                 
-                // Fallback for demo if no docs found
-                if (empty($diet_doctors)) {
-                    // Placeholder logic to ensure section isn't empty in dev
-                     $diet_doctors = array_slice($doctors, 0, 3);
-                }
+                // No names in doctors-data.php yet: show how to book instead of unrelated doctors
+if (empty($diet_doctors)) {
+    echo '<p class="text-center">To book an appointment with a dietician, call <a href="tel:01204021900">0120-4021900</a> or <a href="book-appointment">book online</a>.</p>';
+}
 
                 foreach ($diet_doctors as $doctor): 
                 ?>

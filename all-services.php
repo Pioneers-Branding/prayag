@@ -316,7 +316,7 @@
                         </div>
 
                         <div class="service-card" data-category="clinical" data-name="Urology">
-                            <a href="urology-urodynamics" class="service-card-link">
+                            <a href="urology" class="service-card-link">
                                 <div class="service-icon">
                                    <img src="assets/images/UROLOGY.webp" alt="Urology" style="width: 37px;">
                                 </div>

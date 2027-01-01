@@ -5,7 +5,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fracture Fixation & Trauma Care - Orthopedics | Prayag Hospital</title>
+    <title>Fracture Treatment &amp; Trauma Care in Noida | Prayag Hospital</title>
+    <meta name="description" content="Fracture and trauma care at Prayag Hospital, Sector 41, Noida, with a 24x7 emergency. See how broken bones are fixed and how recovery goes.">
 
     <?php include 'header-links.php'; ?>
 

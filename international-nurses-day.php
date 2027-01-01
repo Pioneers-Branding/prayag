@@ -16,6 +16,7 @@ $eventDetails = [
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>International Nurses Day 2026 - Prayag Hospital</title>
+    <meta name="description" content="How Prayag Hospital, Noida marked International Nurses Day 2026 with its nursing team.">
     <?php include 'header-links.php'; ?>
     <style>
         .nurses-day-hero {

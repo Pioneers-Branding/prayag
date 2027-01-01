@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>10 Things Every Woman Should Know About Choosing a Gynecologist in Noida | Prayag Hospital</title>
+    <title>10 Things to Know Before Choosing a Gynaecologist in Noida</title>
     <meta name="description" content="Looking for a trusted gynecologist in Noida or Sector 41? Discover 10 essential factors every woman should know—from doctor expertise and patient safety to ultrasound & maternity care.">
     <meta name="keywords" content="Gynecologist in Noida, Gynecologist in Sector 41, Choosing a Gynecologist in Noida, Ultrasound in Noida for Pregnancy, Women Health Noida, Maternity Hospital Sector 41">
 

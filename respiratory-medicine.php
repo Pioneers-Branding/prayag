@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pulmonologist & Chest Specialist in Noida | Prayag</title>
+    <meta name="description" content="Care for asthma, COPD, TB, allergy and long-lasting cough at Prayag Hospital, Sector 41, Noida. See tests, treatment and doctors.">
 
     <?php include 'header-links.php'; ?>
 

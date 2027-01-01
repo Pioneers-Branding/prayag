@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Health Blog - Latest Medical News & Insights | Prayag Hospital</title>
+    <title>Health Blog | Prayag Hospital, Noida</title>
     <meta name="description" content="Read expert medical articles, health tips, and wellness insights from Prayag Hospital Noida doctors and healthcare specialists.">
 
     <?php include 'header-links.php'; ?>
@@ -340,6 +340,30 @@
                                         <span>Critical Care</span>
                                     </div>
                                     <a href="icu-support-in-noida" class="btn-read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Blog Post: Kidney stone treatment -->
+                        <article class="blog-post-card" data-category="health-wellness" data-date="2027-01-02" data-popularity="0">
+                            <a href="kidney-stone-treatment-in-noida" class="blog-post-image">
+                                <img src="assets/images/urology-main.webp" alt="Urology care at Prayag Hospital" loading="lazy">
+                            </a>
+                            <div class="blog-post-content">
+                                <div class="blog-post-meta">
+                                    <span class="meta-item"><i class="far fa-calendar"></i> Jan 02, 2027</span>
+                                    <span class="meta-item"><i class="far fa-clock"></i> 4 min read</span>
+                                </div>
+                                <h3 class="blog-post-title">
+                                    <a href="kidney-stone-treatment-in-noida">Kidney Stone Treatment in Noida: Options and Recovery</a>
+                                </h3>
+                                <p class="blog-post-excerpt">When a stone passes on its own, when it needs treatment, and how to avoid another one.</p>
+                                <div class="blog-post-footer">
+                                    <div class="author-info">
+                                        <img src="assets/images/favicon.png" alt="" class="author-avatar">
+                                        <span>Urology</span>
+                                    </div>
+                                    <a href="kidney-stone-treatment-in-noida" class="btn-read-more">Read Article <i class="fas fa-arrow-right"></i></a>
                                 </div>
                             </div>
                         </article>

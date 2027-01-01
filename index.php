@@ -308,7 +308,7 @@
                                 </a>
 
                                 <!-- Speciality Card 9 -->
-                                <a href="laparoscopic-surgery" class="speciality-card">
+                                <a href="general-surgery" class="speciality-card">
                                     <div class="speciality-icon">
                                         <i class="fas fa-lungs"></i>
                                     </div>

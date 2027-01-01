@@ -5,7 +5,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hepatology & Liver Care | Prayag Hospital</title>
+    <title>Liver Specialist in Noida | Hepatology | Prayag Hospital</title>
+    <meta name="description" content="Care for fatty liver, hepatitis, jaundice and cirrhosis at Prayag Hospital, Sector 41, Noida. See tests, treatment and how to book.">
 
     <?php include 'header-links.php'; ?>
 

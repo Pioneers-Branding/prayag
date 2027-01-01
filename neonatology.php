@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NICU & Neonatology Services in Noida | Prayag Hospital</title>
+    <meta name="description" content="Level III NICU at Prayag Hospital, Sector 41, Noida, for premature and sick newborn babies. See the care given and how families are helped.">
 
     <?php include 'header-links.php'; ?>
 

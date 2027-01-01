@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Total Knee & Hip Replacement - Joint Surgery | Prayag Hospital</title>
+    <title>Knee &amp; Hip Replacement in Noida | Prayag Hospital</title>
+    <meta name="description" content="Knee and hip replacement at Prayag Hospital, Sector 41, Noida: who may need it, types of surgery, hospital stay and recovery.">
 
     <?php include 'header-links.php'; ?>
 

@@ -26,7 +26,7 @@ if (!$doctor) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr. Garima Srivastav – Obstetrician & Gynaecologist in Noida | Prayag Hospital</title>
+    <title>Dr. Garima Srivastav – Obstetrician &amp; Gynaecologist in Noida</title>
     <meta name="description" content="Consult Dr. Garima Srivastav, Obstetrician & Gynaecologist at Prayag Hospital, Noida with 15 years' experience. Book an appointment online.">
     <meta name="keywords" content="gynaecologist in noida, obstetrician in noida">
 

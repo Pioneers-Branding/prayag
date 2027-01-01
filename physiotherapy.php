@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Physiotherapy Hospital in Noida | Back Pain Physiotherapy | Prayag</title>
+    <title>Physiotherapy Hospital in Noida | Prayag Hospital</title>
     <meta name="description" content="Expert physiotherapy & rehabilitation in Noida for pain, injury & post-surgery recovery at Prayag Hospital. Book a physio session today.">
     <meta name="keywords" content="physiotherapy in noida, physiotherapist noida, rehabilitation centre noida, back pain physio noida">
 
@@ -472,10 +472,9 @@ $physio_doctors = array_filter($doctors, function ($doctor) {
     return $is_physio_code || $is_diagnostics_physio;
 });
 
-// Fallback for demo if no docs found
+// No names in doctors-data.php yet: show how to book instead of unrelated doctors
 if (empty($physio_doctors)) {
-    // Placeholder logic to ensure section isn't empty in dev
-    $physio_doctors = array_slice($doctors, 0, 3);
+    echo '<p class="text-center">To book a physiotherapy appointment, call <a href="tel:01204021900">0120-4021900</a> or <a href="book-appointment">book online</a>.</p>';
 }
 
 foreach ($physio_doctors as $doctor):

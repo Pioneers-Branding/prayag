@@ -175,7 +175,7 @@
                                             <li><a href="neonatology" class="mega-menu-item"><i
                                                         class="fas fa-baby"></i> <span>Neonatology</span></a>
                                             </li>
-                                            <li><a href="urology-urodynamics" class="mega-menu-item"><img loading="lazy" decoding="async"
+                                            <li><a href="urology" class="mega-menu-item"><img loading="lazy" decoding="async"
                                                         src="assets/images/UROLOGY.webp" alt="Urology"
                                                         style="width: 20px;"><span>Urology</span></a>
                                             </li>
@@ -311,7 +311,7 @@
                             <li><a href="dental-science">Dental Science</a></li>
                             <li><a href="oral-maxillofacial-surgery">Oral & Maxillofacial Surgery</a></li>
                             <li><a href="neonatology">Neonatology</a></li>
-                            <li><a href="urology-urodynamics">Urology</a></li>
+                            <li><a href="urology">Urology</a></li>
                         </ul>
 
                         <!-- Diagnostics & Support -->

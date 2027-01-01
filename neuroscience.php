@@ -5,7 +5,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Neurology Hospital Noida | Brain Specialist Hospital | Prayag</title>
+    <title>Neurology Hospital in Noida | Brain Specialists | Prayag</title>
     <meta name="description" content="Brain and spine care in Noida & Greater Noida. Consult a neurologist in Greater Noida or our neuro surgeons for stroke, epilepsy, brain tumor & spine care.">
     <meta name="keywords" content="neurology hospital in noida, neurologist in noida, neurosurgeon noida, brain hospital noida">
 

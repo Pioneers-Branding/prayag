@@ -29,7 +29,7 @@ if (!$doctor) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr. Sharat Kumar Garg – Neurosurgeon in Noida | Prayag Hospital</title>
+    <title>Dr. Sharat Kumar Garg – Neurosurgeon in Noida | Prayag</title>
     <meta name="description" content="Consult Dr. Sharat Kumar Garg, Consultant Neurosurgeon at Prayag Hospital, Noida with 10 years of experience in brain tumour, spine and head injury surgery. Book an appointment or call 0120-4021900.">
     <meta name="keywords" content="neurosurgeon in noida, brain and spine surgeon in noida">
 

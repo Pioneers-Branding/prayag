@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Oral & Maxillofacial Surgeon in Noida | Prayag</title>
+    <meta name="description" content="Surgery for the jaw, face and mouth at Prayag Hospital, Sector 41, Noida: wisdom teeth, jaw fractures, cysts and more.">
 
     <?php include 'header-links.php'; ?>
 

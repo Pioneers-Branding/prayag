@@ -36,7 +36,7 @@ if (!$doctor) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr. Sachin Kumar – Orthopedic Surgeon in Noida | Prayag Hospital</title>
+    <title>Dr. Sachin Kumar – Orthopedic Surgeon in Noida | Prayag</title>
     <meta name="description" content="Consult Dr. Sachin Kumar, Orthopedic Surgeon at Prayag Hospital, Noida with 15 years' experience. Book an appointment online or call 0120-4021900.">
     <meta name="keywords" content="orthopedic surgeon in noida">
 

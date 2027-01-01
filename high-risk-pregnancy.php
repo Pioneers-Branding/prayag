@@ -5,7 +5,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>High-Risk Pregnancy Care Unit | Prayag Hospital</title>
+    <title>High-Risk Pregnancy Care in Noida | Prayag Hospital</title>
+    <meta name="description" content="What makes a pregnancy high risk, how often to have check-ups, and warning signs that need a doctor today. Care in Sector 41, Noida.">
 
     <?php include 'header-links.php'; ?>
 
@@ -49,11 +50,9 @@
                 <div class="row align-items-center">
                     <!-- Left Column: Text Content -->
                     <div class="col-lg-7 col-md-12">
-                        <h1 class="hero-main-title">
-                            High-Risk Pregnancy Care Unit
-                        </h1>
+                        <h1 class="hero-main-title">High-Risk Pregnancy Care in Noida</h1>
                         <p class="hero-subtitle" style="color:#000 !important">
-                            Specialized care for complex pregnancies. We ensure the safety of both mother and baby with advanced monitoring, expert obstetricians, and a Level III NICU.
+                            Specialized care for complex pregnancies. Closer monitoring for mother and baby, obstetricians on call and a Level III NICU.
                         </p>
 
                         <!-- CTA Buttons -->
@@ -178,7 +177,7 @@
             <div class="overview-content">
                 <h2 class="overview-heading">Expert Care for Complex Pregnancies</h2>
                 <p class="overview-text">
-                    Pregnancy is a beautiful journey, but sometimes medical conditions can make it "high-risk," requiring extra care and monitoring. At Prayag Hospital, our High-Risk Pregnancy Care Unit is dedicated to managing these complexities to ensure a safe delivery.
+                    <strong>A pregnancy is called high risk when the mother or baby needs closer checks than usual.</strong> Common reasons are high blood pressure, diabetes, thyroid disease, twins, an earlier preterm birth, or age over 35. Many women in this group still have a healthy baby.
                 </p>
                 <p class="overview-text">
                     Our team of experienced obstetricians, fetal medicine specialists, and neonatologists work together to handle conditions like gestational diabetes, preeclampsia, multiple pregnancies, and preterm labor.
@@ -524,7 +523,7 @@
                             <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3"
                                 data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    Urgent warning signs include severe severe headache, blurred vision, sudden swelling of face/hands, decreased baby movement, vaginal bleeding, or fluid leakage. Contact your doctor immediately if any of these occur.
+                                    Urgent warning signs include severe headache, blurred vision, sudden swelling of face/hands, decreased baby movement, vaginal bleeding, or fluid leakage. Do not wait for your next visit. Come to the hospital at once or call 0120-4021900.
                                 </div>
                             </div>
                         </div>

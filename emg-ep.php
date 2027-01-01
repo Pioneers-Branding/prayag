@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EMG & Nerve Conduction Test in Noida | Prayag Hospital</title>
+    <meta name="description" content="EMG and nerve conduction tests check how nerves and muscles work. See why they are done, how to prepare and how to book in Sector 41, Noida.">
 
     <?php include 'header-links.php'; ?>
 

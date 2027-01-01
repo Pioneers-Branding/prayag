@@ -29,7 +29,7 @@ if (!$doctor) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr. Harekrishna Pattra – General Surgeon in Noida | Prayag Hospital</title>
+    <title>Dr. Harekrishna Pattra – General Surgeon in Noida | Prayag</title>
     <meta name="description" content="Consult Dr. Harekrishna Pattra, General Surgeon at Prayag Hospital, Noida with 50 years' experience. Book an appointment online or call 0120-4021900.">
     <meta name="keywords" content="general surgeon in noida">
 

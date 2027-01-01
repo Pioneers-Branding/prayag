@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>International Patients - World-Class Healthcare | Prayag Hospital</title>
+    <title>International Patients | Prayag Hospital, Noida</title>
+    <meta name="description" content="Planning treatment in Noida from abroad? See how Prayag Hospital helps with medical opinions, visa papers, travel and your stay.">
 
     <?php include 'header-links.php'; ?>
     <link rel="stylesheet" href="assets/css/international-journey.css">

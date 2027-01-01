@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Psychiatrist in Noida | Mental Health Care | Prayag</title>
+    <meta name="description" content="Help for anxiety, depression, sleep problems and addiction at Prayag Hospital, Sector 41, Noida. Private visits. See how to book.">
 
     <?php include 'header-links.php'; ?>
 

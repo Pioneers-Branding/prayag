@@ -5,7 +5,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Infertility Treatment & Care | Prayag Hospital</title>
+    <title>Infertility Treatment in Noida | Prayag Hospital</title>
+    <meta name="description" content="When to see a doctor about trouble getting pregnant, which tests both partners need and what treatments are offered at Prayag Hospital, Noida.">
 
     <?php include 'header-links.php'; ?>
 

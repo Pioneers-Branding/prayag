@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Eye Specialist & Ophthalmologist in Noida | Prayag</title>
+    <meta name="description" content="Eye care at Prayag Hospital, Sector 41, Noida: cataract, glaucoma, retina checks and glasses. See services, doctors and how to book.">
 
     <?php include 'header-links.php'; ?>
 

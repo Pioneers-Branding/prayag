@@ -5,7 +5,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Surgical Oncology | Prayag Hospital</title>
+    <title>Cancer Surgery in Noida | Surgical Oncology | Prayag</title>
+    <meta name="description" content="Cancer surgery at Prayag Hospital, Sector 41, Noida. See which cancers are operated on, how care is planned and what to bring to the first visit.">
 
     <?php include 'header-links.php'; ?>
 

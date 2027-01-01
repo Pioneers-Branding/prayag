@@ -5,7 +5,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Endoscopy & Colonoscopy Services | Prayag Hospital</title>
+    <title>Endoscopy and Colonoscopy in Noida | Prayag Hospital</title>
+    <meta name="description" content="How to prepare for an endoscopy or colonoscopy, how long it takes and when you can go home. Done at Prayag Hospital, Sector 41, Noida.">
 
     <?php include 'header-links.php'; ?>
 
@@ -50,10 +51,10 @@
                     <!-- Left Column: Text Content -->
                     <div class="col-lg-7 col-md-12">
                         <h1 class="hero-main-title">
-                            Advanced Interventional Endoscopy
+                            Endoscopy and Colonoscopy in Noida
                         </h1>
                         <p class="hero-subtitle" style="color:#000 !important">
-                            State-of-the-art diagnostic and therapeutic endoscopy services. Minimally invasive solutions for digestive disorders with maximum comfort and safety.
+                            Camera tests for the food pipe, stomach and bowel, with sedation available. Most people go home the same day.
                         </p>
 
                         <!-- CTA Buttons -->
@@ -137,7 +138,7 @@
                             <i class="fas fa-shield-virus"></i>
                         </div>
                         <div class="feature-content">
-                            <h3 class="feature-title">100% Sterile</h3>
+                            <h3 class="feature-title">Cleaned Scopes</h3>
                         </div>
                     </div>
                 </div>
@@ -175,13 +176,13 @@
             <div class="overview-content">
                 <h2 class="overview-heading">Minimally Invasive Diagnostics</h2>
                 <p class="overview-text">
-                    Endoscopy allows doctors to look inside your body using a flexible tube with a camera. At Prayag Hospital, we perform thousands of diagnostic and therapeutic endoscopic procedures annually with high success rates.
+                    <strong>An endoscopy looks at the food pipe and stomach. A colonoscopy looks at the large bowel.</strong> Both use a thin, flexible tube with a camera. A doctor may ask for one if you have trouble swallowing, stomach pain that does not go away, blood in the stool, black stool, or weight loss without a reason.
                 </p>
                 <p class="overview-text">
-                    Our unit is equipped with the latest NBI (Narrow Band Imaging) technology for early detection of cancers. We emphasize patient comfort, offering procedures under sedation to ensure a painless experience.
+                    Tell the team about all your medicines, mainly blood thinners and diabetes medicines, and if you are pregnant. Sedation can be given to help you relax. If you have it, do not drive for 24 hours and bring someone to take you home. Our unit also uses NBI (Narrow Band Imaging), which helps the doctor see small changes in the lining.
                 </p>
                 <p class="overview-text">
-                    From removing polyps to stopping internal bleeding and removing bile duct stones (ERCP), our interventional capabilities avoid the need for major surgeries in many cases.
+                    Some problems can be treated in the same sitting: removing polyps, stopping bleeding, or taking out bile duct stones (ERCP). <strong>After the test, go to an emergency department if you have heavy bleeding, chest pain, severe stomach pain or vomiting that does not stop.</strong>
                 </p>
             </div>
 
@@ -189,6 +190,9 @@
                 <img src="assets/images/endoscopy-main.webp" alt="Endoscopy Procedure"
                     class="overview-image">
             </div>
+
+            <img src="assets/images/endoscopy-colonoscopy-preparation.webp" width="1080" height="960" loading="lazy" alt="Endoscopy and colonoscopy compared: no food for at least 6 hours before an endoscopy, laxative the day before a colonoscopy, and no driving for 24 hours after sedation." style="width:100%;max-width:640px;height:auto;border-radius:14px;display:block;margin:24px auto;">
+            <p class="overview-text" style="font-size:14px;">Sources: <a href="https://www.nhs.uk/tests-and-treatments/gastroscopy/" rel="noopener" target="_blank" style="color:#0f766e;text-decoration:underline;font-weight:600;">NHS, gastroscopy</a> and <a href="https://www.nhs.uk/tests-and-treatments/colonoscopy/" rel="noopener" target="_blank" style="color:#0f766e;text-decoration:underline;font-weight:600;">NHS, colonoscopy</a>.</p>
 
             <div class="overview-highlights">
                 <div class="overview-highlight">
@@ -433,7 +437,7 @@
                             <div id="faqCollapse1" class="accordion-collapse collapse show"
                                 aria-labelledby="faqHeading1" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    A diagnostic upper GI endoscopy usually takes only 5-10 minutes. A colonoscopy takes 20-30 minutes. Therapeutic procedures may take longer.
+                                    An upper endoscopy is usually done within 15 to 45 minutes and a colonoscopy within 30 to 45 minutes. Plan for 2 to 4 hours in the hospital. It takes longer if something is treated at the same time.
                                 </div>
                             </div>
                         </div>
@@ -465,7 +469,7 @@
                             <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3"
                                 data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    If sedation is used, you will feel drowsy for a few hours. We strongly recommend having someone accompany you and not driving for the rest of the day.
+                                    If sedation is used, you will feel drowsy for a few hours. Bring someone with you and do not drive for 24 hours.
                                 </div>
                             </div>
                         </div>
@@ -481,7 +485,7 @@
                             <div id="faqCollapse4" class="accordion-collapse collapse" aria-labelledby="faqHeading4"
                                 data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    The risk is extremely low. We follow strict international protocols for high-level disinfection of endoscopes after every single use.
+                                    Infection from the scope is rare. Our endoscopes go through high-level disinfection after every use.
                                 </div>
                             </div>
                         </div>

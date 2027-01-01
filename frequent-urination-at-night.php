@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Frequent Urination at Night? It Could Be Your Prostate | Prayag Hospital</title>
+    <title>Frequent Urination at Night: Could It Be Your Prostate?</title>
     <meta name="description" content="Waking up frequently at night to urinate? Learn about enlarged prostate, BPH symptoms, other causes and when to see a urologist in Noida.">
     <meta name="keywords" content="Frequent urination at night, Enlarged prostate in Noida, BPH treatment in Noida, Urologist in Noida, Urologist in Sector 41 Noida, Prostate problems in men, Prostate health, Frequent urination in men">
 

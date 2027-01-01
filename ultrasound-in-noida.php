@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ultrasound in Noida: Types, Uses, Preparation & When You Need One | Prayag Hospital</title>
+    <title>Ultrasound in Noida: Types, Uses and Preparation | Prayag</title>
     <meta name="description" content="Looking for an ultrasound in Noida? Learn about ultrasound types, uses, preparation and when you need one. Book a pregnancy, 4D or Color Doppler scan at Prayag Hospital.">
     <meta name="keywords" content="Ultrasound in Noida, Ultrasound Centre in Noida, Pregnancy Ultrasound Noida, 4D Ultrasound Noida, Color Doppler Noida, Ultrasound Test">
 

@@ -29,7 +29,7 @@ if (!$doctor) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr. Naveen Kumar – Gastroenterologist in Noida | Prayag Hospital</title>
+    <title>Dr. Naveen Kumar – Gastroenterologist in Noida | Prayag</title>
     <meta name="description" content="Consult Dr. Naveen Kumar, Gastroenterologist at Prayag Hospital, Noida with 22 years' experience. Book an appointment online or call 0120-4021900.">
     <meta name="keywords" content="gastroenterologist in noida">
 

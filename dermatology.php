@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dermatologist & Skin Clinic in Noida | Prayag Hospital</title>
+    <meta name="description" content="Skin, hair and nail care at Prayag Hospital, Sector 41, Noida. See the problems treated, the procedures offered and how to book a dermatologist.">
 
     <?php include 'header-links.php'; ?>
 

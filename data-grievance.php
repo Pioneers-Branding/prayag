@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Data Principal Rights & Privacy Grievance Portal | Prayag Hospital</title>
+    <title>Your Data Rights &amp; Privacy Grievances | Prayag Hospital</title>
     <meta name="description"
         content="Exercise your statutory rights under the Digital Personal Data Protection (DPDP) Act, 2023 at Prayag Hospital — Request data summary, correction, erasure, nomination, or submit a privacy grievance to the DPO.">
     <meta name="keywords"

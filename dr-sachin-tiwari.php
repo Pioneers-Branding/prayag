@@ -29,7 +29,7 @@ if (!$doctor) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr. Sachin Tiwari – General Physician in Noida | Prayag Hospital</title>
+    <title>Dr. Sachin Tiwari – General Physician in Noida | Prayag</title>
     <meta name="description" content="Consult Dr. Sachin Tiwari, Consultant General Medicine (MBBS, DNB Gen. Medicine) at Prayag Hospital, Noida with 2 years of experience. Book an appointment online or call 0120-4021900.">
     <meta name="keywords" content="general physician in noida, md medicine doctor in noida, dr sachin tiwari">
 

@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr. Bhojendra Pal Singh | Founder & Chairman | Prayag Hospital</title>
+    <title>Dr. Bhojendra Pal Singh, Founder &amp; Chairman | Prayag</title>
+    <meta name="description" content="Meet Dr. Bhojendra Pal Singh, founder and chairman of Prayag Hospital and Research Centre, Noida.">
 
     <!-- Signature Font -->
     <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">

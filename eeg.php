@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EEG Test (Brain Activity) in Noida | Prayag Hospital</title>
+    <meta name="description" content="An EEG records the electrical activity of the brain. See why it is done, how to prepare your hair and medicines, and how to book one in Noida.">
 
     <?php include 'header-links.php'; ?>
 

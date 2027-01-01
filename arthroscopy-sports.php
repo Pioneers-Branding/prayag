@@ -5,7 +5,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arthroscopy & Sports Injury Clinic - ACL, PCL, Meniscus | Prayag Hospital</title>
+    <title>Arthroscopy &amp; Sports Injury Clinic, Noida | Prayag Hospital</title>
+    <meta name="description" content="Keyhole surgery for ACL, PCL and meniscus tears, shoulder and knee injuries at Prayag Hospital, Sector 41, Noida. See treatments and recovery.">
 
     <?php include 'header-links.php'; ?>
 

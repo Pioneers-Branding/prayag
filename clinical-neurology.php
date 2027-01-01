@@ -5,7 +5,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Clinical Neurology - Stroke, Epilepsy, Migraine | Prayag Hospital</title>
+    <title>Neurologist in Noida: Stroke, Epilepsy, Migraine | Prayag</title>
+    <meta name="description" content="Care for stroke, epilepsy, migraine, Parkinson&#x27;s and nerve problems at Prayag Hospital, Sector 41, Noida. Meet the neurologists and book an OPD visit.">
 
     <?php include 'header-links.php'; ?>
 

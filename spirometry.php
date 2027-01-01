@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Spirometry - Breathing Test & Lung Assessment | Prayag Hospital</title>
+    <title>Spirometry Breathing Test in Noida | Prayag Hospital</title>
+    <meta name="description" content="Spirometry measures how much and how fast you can breathe out. See how to prepare, what happens and how to book one in Noida.">
 
     <?php include 'header-links.php'; ?>
 

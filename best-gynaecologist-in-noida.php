@@ -1389,7 +1389,7 @@
                                     <li><i class="fas fa-check-circle"></i> <span><strong>Labour, Delivery and Recovery (LDR) suites</strong></span></li>
                                     <li><i class="fas fa-check-circle"></i> <span><strong>A Level III NICU</strong> for premature and sick newborns, supported by the hospital&rsquo;s <a href="neonatology">neonatology</a> team</span></li>
                                     <li><i class="fas fa-check-circle"></i> <span><strong>Antenatal classes, dietary counselling and postnatal support</strong></span></li>
-                                    <li><i class="fas fa-check-circle"></i> <span><strong><a href="laparoscopic-surgery">Laparoscopic (keyhole) surgery</a></strong> for hysterectomy, fibroid removal (myomectomy) and ovarian cyst removal</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span><strong><a href="general-surgery">Laparoscopic (keyhole) surgery</a></strong> for hysterectomy, fibroid removal (myomectomy) and ovarian cyst removal</span></li>
                                     <li><i class="fas fa-check-circle"></i> <span><strong><a href="infertility-treatment">Fertility care</a>,</strong> including follicular monitoring, IUI and IVF support</span></li>
                                     <li><i class="fas fa-check-circle"></i> <span><strong>Treatment</strong> for PCOS, fibroids, endometriosis, menstrual disorders, menopause issues and pelvic pain</span></li>
                                 </ul>
@@ -1603,7 +1603,7 @@
                                     </a>
                                 </li>
                                 <li>
-                                    <a href="laparoscopic-surgery">
+                                    <a href="general-surgery">
                                         <span>Laparoscopic Surgery</span>
                                         <i class="fas fa-chevron-right"></i>
                                     </a>

@@ -29,7 +29,7 @@ if (!$doctor) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr. Shabeer Ahmad – Anaesthesiologist in Noida | Prayag Hospital</title>
+    <title>Dr. Shabeer Ahmad – Anaesthesiologist in Noida | Prayag</title>
     <meta name="description" content="Consult Dr. Shabeer Ahmad, Anaesthesiologist at Prayag Hospital, Noida with 17 years' experience. Book an appointment online or call 0120-4021900.">
     <meta name="keywords" content="anaesthesiologist in noida">
 

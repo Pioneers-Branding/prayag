@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dental Clinic & Dentists in Noida | Prayag Hospital</title>
+    <meta name="description" content="Dental care at Prayag Hospital, Sector 41, Noida: root canal, extraction, crowns, implants and gum treatment. See services and book a visit.">
 
     <?php include 'header-links.php'; ?>
 

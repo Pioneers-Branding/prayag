@@ -29,7 +29,7 @@ if (!$doctor) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr. Mitva Agrawal – ENT Specialist in Noida | Prayag Hospital</title>
+    <title>Dr. Mitva Agrawal – ENT Specialist in Noida | Prayag</title>
     <meta name="description" content="Consult Dr. Mitva Agrawal, ENT Specialist at Prayag Hospital, Noida with 3.8 years' experience. Book an appointment online or call 0120-4021900.">
     <meta name="keywords" content="ent specialist in noida">
 

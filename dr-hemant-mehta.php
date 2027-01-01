@@ -29,7 +29,7 @@ if (!$doctor) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr. Hemant Mehta – General Physician in Noida | Prayag Hospital</title>
+    <title>Dr. Hemant Mehta – General Physician in Noida | Prayag</title>
     <meta name="description" content="Consult Dr. Hemant Mehta, Consultant General Medicine (MD Medicine) at Prayag Hospital, Noida with 4 years of experience in diabetes, hypertension, infections and preventive care. Call 0120-4021900.">
     <meta name="keywords" content="general physician in noida, md medicine doctor in noida">
 
