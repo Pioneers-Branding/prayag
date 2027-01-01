@@ -8,8 +8,9 @@
 </IfModule>
 
 RewriteEngine on
-RewriteCond %{HTTPS} off
-RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^prayaghospital\.in$ [NC]
+RewriteRule ^(.*)$ https://www.prayaghospital.in%{REQUEST_URI} [L,R=301]
 
 # Slug change: /orthopedics (and .php) -> /orthopaedics
 RewriteRule ^orthopedics(\.php)?/?$ /orthopaedics [R=301,L,NC]
