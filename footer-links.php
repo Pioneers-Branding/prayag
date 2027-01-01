@@ -15,16 +15,3 @@
    async></script>
 
 
-<script>
-   if (!document.querySelector('#ftamvic9mj')) {
-      var newDiv = document.createElement('div');
-      newDiv.setAttribute('key', 'Popup Congrats Dark');
-      newDiv.setAttribute('class', 'ft');
-      newDiv.setAttribute('id', 'ftamvic9mj');
-      var newScript = document.createElement('script');
-      newScript.setAttribute('src', 'https://wdg.fouita.com/widgets/0x4f35ce.js');
-      newDiv.appendChild(newScript);
-
-      document.body.appendChild(newDiv);
-   }
-</script>
